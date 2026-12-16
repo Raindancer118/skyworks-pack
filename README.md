@@ -7,3 +7,4 @@ Create factories plus Create Aeronautics airships for a small group. NeoForge 1.
 - `undeclared-libraries`: Railways Navigator needs DragonLib, DragonLib needs Architectury. Neither says so on Modrinth.
 - `pins`: newer Sodium releases reject the Veil version bundled with Sable.
 - `exclude`: Modrinth lists Iris (via `iris-flw-compat`) as required for Deep Seas, but the jar does not declare it. Aeronautics also renders wrong with shader packs.
+- Server: give Simple Voice Chat its own UDP port. On the game port it fails to bind and stops the server.

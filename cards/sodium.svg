@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="122">
+<style>
+.card { box-sizing: border-box; height: 112px; padding: 0 20px; display: flex; align-items: center; gap: 20px; border-radius: 12px; background: #f0f2f5; color: #1f2328; font: 17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+img { width: 80px; height: 80px; flex: none; border-radius: 10px; }
+b { display: block; font-size: 21px; line-height: 1.35; }
+@media (max-width: 600px) {
+  .card { padding: 0 14px; gap: 14px; font-size: 14px; line-height: 1.35; }
+  img { width: 64px; height: 64px; }
+  b { font-size: 17px; line-height: 1.25; }
+}
+@media (prefers-color-scheme: dark) { .card { background: #1c2129; color: #f0f6fc; } }
+</style>
+<foreignObject width="100%" height="112"><div xmlns="http://www.w3.org/1999/xhtml" class="card"><img src="data:image/webp;base64,UklGRnQEAABXRUJQVlA4IGgEAAAwHQCdASqgAKAAPj0ei0QiIaEU2vQcIAPEsrdurmJUnX+PLfkPz9HNpl/6ffCHmTqF/cd7gH8A/kPSN8wH/G9JL0W+gZ/JOoz9ADyyfag/cTKb7+hZK7u7u70cZQeF98g60Y3WZ45saUWNV09g8+7ikBamN4DKLGzU+TKEFlAnl7BrdKV5Kr/UoVyWyeoPhEm9E9iEP5Ns/wgMHyTKTbPNz1qTLfPIENh6KYXyFLfJhIrlJ8qIITWarr3+pCXNp4cJOwVe7w8UlampnemJFGStPkHLXr3KYeOxeveRvgOcOf7nWbT9QcPOxjWvK7fTQmIG8AD+7e4/+dFcc8Xbgf/Lx563t1HAhkC7u9X1wwgOf/p4ZIM0FeR7U+wzBOPfhe4vlL4M/dq5I3eGovoFlz1gDFURBj6Yfgyb50CNA1S7Cb9OVA9+Twj7MU+ll/KaSu4SoG5oFSeD4fyI2LZYRwxH6ooH+jaa9PhDxyDOP1iLcBdUezAHFG4csScn2wLo/sQUNHXb4glSc453Q5BIR78vaVx5VONMmqRzxBoOHZsv9EyDswO0bP4RuL0+OX6Qjv1QP2zvDIjl0KQJxGcLc/v3n3MMK1Rojp2iXd0qkJmUPXFOuiw7OwmWDrlQyEbuhi8mbt0EyuzR5QzXeY7wkvHVDDXMnaUrxOHW2I0TcA2K/TYcT0k/EK1UjlCiPYvXHYWWGeaVzEg0MuavRObVMdW58uJj8ewNdCNv1X57j/QbLBXMgmkOx9a0wKvblnWl1eb2oxjl/KbfHjTsdM2u7udYzGllIsbfhEHlw5nR1Pt7zp1f69X+HTRL+lxqtA/EkqM4/2KBI0llqFUdcfmZVK4IkF89EGWE31Jtrfmr00Ksz/1TrmnfEgCAmycjxxRECW/yGTL46rz4Xe/Lru08DYzisWc6FhJaPzDAdRxMuyoKAmUAOmQ0DKHRUkl6a7Z1QysO9tbbs5uNYQmrG66aQhhCTj/40gIHUQNGevtTd4nC1WA6BbhpRHJPvimpH5DosW35GH/ZwP306L/mEtcAxV/vwpcL+rjhW+abz+7eNAIXUq6rx6M3ziaIYtNQeRj/VUH9d1hTEF3/S4kawS5o2kEBJ8d+bV9/bth0Gg8Dzez2q3KVd5uj3z9KNz3evupNXVGPjBXkCbJ+/aeMAMMdIP25qljMXfEfp/KuW0NTbr/RVVPWeRHBSz/5/5Esduk4dr/85pjH7aYwD2MP97R3XxYP93fT1GhSuq0/f8TydpOl2OBPjbKFI0MKoNeiPQNWgSZCUR4UOuDW7aMxjuNuQwxW0j2hNEL1HypcXI0lIWnuC2G/DefbknwCZ7QFPydfsSO3wV7nXRxtIkgdopSH3IV5+HXCHUWp3Vh89wFyiaie6GoLVRPOJen6t2VlkdMV3mEcnJ9R0H4nyml67EjYaXcSXC3zaoZLHUkpF2H8kj2HnDDL/R/Tmbeb16y4pqL8xiELNKYmUAj5zr+djjReK4FIZwoP2im0yAA=" alt=""/><div><b>Sodium</b>Schnellere Grafik und deutlich mehr FPS.</div></div></foreignObject>
+</svg>

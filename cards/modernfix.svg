@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="122">
+<style>
+.card { box-sizing: border-box; height: 112px; padding: 0 20px; display: flex; align-items: center; gap: 20px; border-radius: 12px; background: #f0f2f5; color: #1f2328; font: 17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+img { width: 80px; height: 80px; flex: none; border-radius: 10px; }
+b { display: block; font-size: 21px; line-height: 1.35; }
+@media (max-width: 600px) {
+  .card { padding: 0 14px; gap: 14px; font-size: 14px; line-height: 1.35; }
+  img { width: 64px; height: 64px; }
+  b { font-size: 17px; line-height: 1.25; }
+}
+@media (prefers-color-scheme: dark) { .card { background: #1c2129; color: #f0f6fc; } }
+</style>
+<foreignObject width="100%" height="112"><div xmlns="http://www.w3.org/1999/xhtml" class="card"><img src="data:image/webp;base64,UklGRhgFAABXRUJQVlA4IAwFAAAQJACdASqgAKAAPj0ai0MiIaEZaVzgIAPEtIALZj81dk/+45d/2P5ocRrk1xk/EzEHwORDc0/zUZVBYon5dgyfl2GXDZcEtPhRA0UC4Dy1/R/955CLHJb3C2Ed6OA3k5ftqyziSMZe/nDkghSPxOeb6KIwEyXb4nEWHn+iTiJwhvWl1EsUBd5w5DJ9e3ZrRHyWqvV1yTlduzLapmbBc+CisDfDAAUC4Hjb+RQ0YN3Oh2mzHx9yySyguw3Zrer8VC9TI/7BYzEsBVWl+c91lpfj22awo2web+R/TPL4Tgs/VacieaJip5r7WFmcLoRY2FUAVjvnJY+xApSXN5QVLb6D+vnbBT9MR6BkXI9/3QeHzHi70iu3ZPr9jGcgInSHZG5XwMDaxfss4AAA/v4Uof1+KERz6ToU7EZ0m2v5fZHPlAVkkfw5WZKMur4NOaGxZ4/VGwCzAXXYgFaBu4s8eIKscE+Rva4b0z6CEA+ycij1oCR9F5r0Ue3MA+hDjIlsgV+mvlLQ9pFArkoOnlqOSUexnHr+Vbdoxl48kKJV+4Uf8Thy5BybDtxolrYwGBfzTYFTP5XSdz2uNHxngTs7LOT/GodGdjaTmTvuWKdg2cx4rZF6qpvRQtPy7qlqJh1wIavPmA3IC5kyItOfSagfU1/NhEnqSGicMULuOVczqDnK709AB0xWTvgH/c0wpa6uxFlZZDxqPV/FtOBk63ZswYkVNZTC1AyCEiwbBESV6x5XE2/iMpCdjkg61pzoMs9KM+u5XtJ2yUfevMtJFi4q7VXWKqCqWI560Mhy5xjNXnwGewD7HIeq7R4F7VdCKT2BeYpc946ka6nP4mBknTuBzL4WJIca/URpqkCuuBNXllekhcEIUzuiCdkvlBK8qHOvOtTfMvKYfxjuLOepD0XBEf8NPF3Bgs1flXMBQvNxUj6+wH7o9vU7+KO9oHvygP99s1dG7SZ386jymGQLOTNwtk/o15+YqBp7OLdnt25TyirH6fCI75YR1QaiKUMwhTH+s4aQqe3dldV5c45cXuydiO05h6NmT3N020W4SgX3XAPo5Lz9gwQ7YbGnW/vzKKPTgKqrdJ28CzNUGx7z//8NKW61ZNG/9C5UU0oEg+Z6teUX5THMWWXB1SCvIfkUcKHUvhjQINuhZ/l/wbpT7UPo+BXo3+9kOsBE//KWqUkkdxs0GO8VbJY7eoyr6I8Vzwdw6hfdQg5JmcxILH1hzknmcDIxU32f0PTkhesc58caeAINhdgrvTlUA/WcpIieWP2HFDJzT0mhfu908M1xMjJm2+DNLuxZ/+LYcei215g6hFGOuoTT6KsbnBxMWwBG8OAd2fpJaonV1OEPtOheShZm0XDgq51nUlfSCKv5zFkP7cBOvvhoxfzYWj0WdazuWRuWnHmoEGpud2pYrJj1jWykm3IISvylDFQL09c7kSkhkFCre2u8oR0AJ/bELNkO+lrsi4AB/d8ROFlh9UXdYBy7nmlP/GTl2B339V5+0/EvnjlbM/FHMOumLScr4RVaUCIbhdGxYnkNhYJxm0yXNBlj3D4v8idIPoqlx5rVlybQumBOjDrv5e9eVrk6vu65XxNN+JeYlkpbz88S6ouwuJ2Ew5zC1t41Eck6EAk/TDdDm9GqbGspIGA9DvTCEatV7QkuzzPJ+6G/r2aRlgJYLn3dNysBuVfrRUQnpdxF5O0nmTa1t3f1WniTxby1YIAAAA==" alt=""/><div><b>ModernFix</b>Schnellerer Start, weniger Speicherverbrauch und viele behobene Fehler.</div></div></foreignObject>
+</svg>

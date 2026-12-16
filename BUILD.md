@@ -7,3 +7,4 @@
 - `github`: mods that are not on Modrinth, checked against their sha256. SlimeKnights has no Tinkers' Construct for 1.21.1, so the pack uses the unofficial port Neo Tinkers' with the Neo Mantle version its release notes name.
 - `exclude`: Modrinth lists Iris (via `iris-flw-compat`) as required for Deep Seas, but the jar does not declare it. Aeronautics also renders wrong with shader packs.
 - Server: give Simple Voice Chat its own UDP port. On the game port it fails to bind and stops the server.
+- `python3 readme.py` builds `README.md` and `cards/` from `cards.json`. It stops if a mod in the pack has no card.

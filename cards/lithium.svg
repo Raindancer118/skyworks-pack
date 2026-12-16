@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="122">
+<style>
+.card { box-sizing: border-box; height: 112px; padding: 0 20px; display: flex; align-items: center; gap: 20px; border-radius: 12px; background: #f0f2f5; color: #1f2328; font: 17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+img { width: 80px; height: 80px; flex: none; border-radius: 10px; }
+b { display: block; font-size: 21px; line-height: 1.35; }
+@media (max-width: 600px) {
+  .card { padding: 0 14px; gap: 14px; font-size: 14px; line-height: 1.35; }
+  img { width: 64px; height: 64px; }
+  b { font-size: 17px; line-height: 1.25; }
+}
+@media (prefers-color-scheme: dark) { .card { background: #1c2129; color: #f0f6fc; } }
+</style>
+<foreignObject width="100%" height="112"><div xmlns="http://www.w3.org/1999/xhtml" class="card"><img src="data:image/webp;base64,UklGRjoEAABXRUJQVlA4IC4EAADQGwCdASqgAKAAPj0ejUSiIaGSmwRUIAPEsrdvWAcKWavnd9PIwc77xRem7+y3qA/abqgegB+4HWU+g70uX7Q/uB7Umq2KAcs6oBde+gzst2pv71v4BJBHYg+3eendvbUleKq/Rc1LLvMAYMjXXhCkStL4E4eLvYtW96z9WV676aqT0G5PZJayP+aypIc6wJmJKIDEetxNUjlgKxVBJY06M2G59gSU/jcRpDdNh0KxIYiHduFbSoR2yiHiUEacuabhO3bYZNkfYxsGLYwkPrdQ4BArXneYI1mRxYhEUkrw+zV8sZebbYAA/uuQP/+uA/+g7/84D40v7rkg4AAHLMU4ACmJMg9i9oArVMnpDH+LKdkS1ZxEcLEPEc3+Z3Np4W9tw4H3v7aIS/XxUwiRamUAlOKR9x/q2DjSjdgzwq65aEoKpcBi0mXEdxua80VxnW7ydSBEvTVjtfFmFbmeEHHqnU5pjddf/SFtB8JgbURTurlLeROoC4TSnx4bDPQV2yA6pFv7pxyfpBNDA/l+4fLUVKeXQvgldUPj242G1IfQNic/XU70azrAWiZ4OlNZC+Ke6PjZaK1eiD59LtQ+NFcFYn89DaBGP6n1t2ULntxgM0n/Gc2ELT9xCU9mQ9X1JeI0S6cHm2sOQClnTUIN4jL+ryikm+t3MQFpvUnYHErWCfhW2a/ZbtGjcNRgohcPkFuBuvttlEkXtA2EhFnaVjlYJtE0S68yjohC6GQosc4GdkE2wzZaBx9V9LtiaXymxtVxAQ7zwdYwAI1dii3bPS+k6MdwQCs7eOYLV4PyR7t6JuUZ6UtVlZjMM+zPq48cb+4a8nbIiW2iyOvWH2u1XmlK2sxpqfpeIIXDBQgwgguPUVz50ChTs1cYHa5HF3KOGa4V8lr6mWnikqtvNutT7259X3hBpqPRIA2gDA7BB8GxvpUcxdQVQrvWztgJF0YNn0LabbgnNffE+SiDlcDm6heJfQl/JJIhqoeNZMtKw1pvgUrYLm8TOYmUuZ7XTNflJFxYwUl+tXkPd8YRm1au7RARWPT2bd8Lbtkj/BAfRKmXVadkKsDPC0C2cnVY2X7YOHH/FlZggw/SReLvTk2SMhaPLxfMrecNxDyuBsauWiaHviNtH70JpjKXer5bU8xTJnP/sWIFCp8pPUNAGiYZ+pY/EhGay8ex5Gg8AsrmQ/2QcjyvsYADAtvHVaqzhmgEITQF9VMAeG6xwWaELmD8ADn80UCz7Wmki1DEv/BPD50rBiF1BdzhSKrYRUXcn5kCYAZY1z8a2fhntUuxVmhsQtoVEydX1Tm6Offes7W6ohltMIYclMn1od94fTnHYHBY7PlZx8Y3M0CTFPL+B4zFxwRHu8fkwUUCxIAA4UFyQwzc57fwhcib039318oRts4l+5nDXDgr1XAJP2tbWgAAAA==" alt=""/><div><b>Lithium</b>Beschleunigt die Spiellogik auf Server und Client.</div></div></foreignObject>
+</svg>

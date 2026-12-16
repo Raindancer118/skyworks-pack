@@ -1,0 +1,18 @@
+{
+  "name": "Rain's Skyworks",
+  "version": "0.1.0",
+  "summary": "Create factories and airships for a small group. NeoForge 1.21.1.",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "mods": {
+    "core": ["create", "sable", "create-aeronautics"],
+    "factory": ["create-ironworks", "create-ultimate-factory"],
+    "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas"],
+    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin"],
+    "building": ["create-deco", "create-framed"],
+    "quality-of-life": ["jei", "jade", "jade-sable-compat", "inventory-profiles-next", "simple-voice-chat", "xaeros-minimap", "xaeros-world-map"],
+    "world": ["farmers-delight"],
+    "undeclared-libraries": ["dragonlib", "architectury-api"],
+    "performance": ["sodium", "immediatelyfast", "modernfix", "ferrite-core", "lithium", "entityculling", "dynamic-fps"]
+  }
+}

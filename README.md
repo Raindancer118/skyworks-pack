@@ -50,7 +50,7 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 
 **[Create: Storage](https://modrinth.com/mod/create-storage-neo-forge)**<br>Lagerboxen und Rucksäcke im Create-Look.<br clear="left">
 
-<img src="https://cdn.modrinth.com/data/fUa6OtBG/49089716b624e50307da0d7a23d019d300682e40.gif" width="48" height="48" align="left" alt="">
+<img src="icons/create-let-the-adventure-begin.png" width="48" height="48" align="left" alt="">
 
 **[Create: Let The Adventure Begin](https://modrinth.com/mod/create-let-the-adventure-begin)**<br>Neue Bauwerke im Create-Stil, die ihr in der Welt entdecken könnt.<br clear="left">
 

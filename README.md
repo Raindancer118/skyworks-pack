@@ -64,7 +64,7 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 
 <img src="https://cdn.modrinth.com/data/rxIIYO6c/4c1b02748edd2def6a2427f494735641570c34ec_96.webp" width="48" height="48" align="left" alt="">
 
-**[Neo Tinkers'](https://github.com/vancevoj/neotinkers)**<br>Tinkers' Construct für 1.21.1: Metall schmelzen, gießen und eigene Werkzeuge aus Einzelteilen bauen.<br clear="left">
+**[Neo Tinkers'](https://github.com/vancevoj/neotinkers)**<br>Tinkers' Construct: Metall schmelzen, gießen und eigene Werkzeuge bauen.<br clear="left">
 
 <img src="https://cdn.modrinth.com/data/TyCTlI4b/e31c7e2f8769d317339e25b2a8d1b40fbf312729_96.webp" width="48" height="48" align="left" alt="">
 

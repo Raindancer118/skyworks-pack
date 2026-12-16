@@ -1,0 +1,17 @@
+name: release
+on:
+  push:
+    tags: ["[0-9]+.[0-9]+.[0-9]+"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag matches pack version
+        run: test "$(jq -r .version pack.json)" = "$GITHUB_REF_NAME"
+      - run: python3 build.py
+      - run: gh release create "$GITHUB_REF_NAME" dist/*.mrpack --title "Rain's Skyworks $GITHUB_REF_NAME" --prerelease --notes "Import the .mrpack in Prism Launcher or the Modrinth App. NeoForge 1.21.1, Java 21."
+        env:
+          GH_TOKEN: ${{ github.token }}

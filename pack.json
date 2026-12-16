@@ -7,6 +7,7 @@
   "mods": {
     "core": ["create", "sable", "create-aeronautics"],
     "factory": ["create-ironworks", "create-ultimate-factory"],
+    "energy": ["create-diesel-generators", "create-new-age"],
     "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas"],
     "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin"],
     "building": ["create-deco", "create-framed"],
@@ -14,5 +15,7 @@
     "world": ["farmers-delight"],
     "undeclared-libraries": ["dragonlib", "architectury-api"],
     "performance": ["sodium", "immediatelyfast", "modernfix", "ferrite-core", "lithium", "entityculling", "dynamic-fps"]
-  }
+  },
+  "pins": {"sodium": "uMOpc5uV"},
+  "exclude": ["iris-flw-compat", "iris"]
 }

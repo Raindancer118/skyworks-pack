@@ -23,12 +23,12 @@ def pick_version(project, mc):
                 return v
 
 
-def resolve(slugs, mc, pins):
+def resolve(slugs, mc, pins, exclude=()):
     chosen, order = {}, []
 
     def add(ref, requested):
         proj = get(f"/project/{ref}")
-        if proj["id"] in chosen:
+        if proj["id"] in chosen or proj["slug"] in exclude:
             return
         v = get(f"/version/{pins[proj['slug']]}") if proj["slug"] in pins else pick_version(proj["id"], mc)
         chosen[proj["id"]] = {"slug": proj["slug"], "version": v, "env": (proj["client_side"], proj["server_side"]), "requested": requested}
@@ -55,8 +55,9 @@ def main():
     spec = json.loads((ROOT / "pack.json").read_text())
     lock_path = ROOT / "pack.lock.json"
     pins = json.loads(lock_path.read_text()) if "--update" not in sys.argv and lock_path.exists() else {}
+    pins |= spec.get("pins", {})
     slugs = [s for group in spec["mods"].values() for s in group]
-    items = resolve(slugs, spec["minecraft"], pins)
+    items = resolve(slugs, spec["minecraft"], pins, spec.get("exclude", ()))
     lock_path.write_text(json.dumps({i["slug"]: i["version"]["id"] for i in items}, indent=1, sort_keys=True) + "\n")
     index = {"formatVersion": 1, "game": "minecraft", "versionId": spec["version"], "name": spec["name"], "summary": spec["summary"],
              "files": [index_entry(i) for i in items], "dependencies": {"minecraft": spec["minecraft"], "neoforge": spec["neoforge"]}}

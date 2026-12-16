@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Verifies the built pack: hashes, virus scan, declared mod dependencies (client + server), then boots a throwaway server."""
-import hashlib, io, json, os, shutil, subprocess, sys, tempfile, time, tomllib, urllib.request, zipfile
+import hashlib, io, json, os, re, shutil, subprocess, sys, tempfile, time, tomllib, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 JAVA = "/usr/lib/jvm/java-21-openjdk/bin/java"
 HEAP = os.environ.get("HEAP", "4G")
-PLATFORM = {"minecraft", "neoforge", "java", "forge"}
 
 
 def fetch(url, dest, sha512=None):
@@ -35,33 +34,70 @@ def scan(paths):
 
 
 def read_mods(source):
-    """Returns (mod ids, required deps as (owner, dep, side)), including jar-in-jar mods."""
-    ids, deps = set(), []
+    """Returns ({mod id: version}, dependencies as (owner, dep, side, type, range)), including jar-in-jar mods."""
+    mods, deps = {}, []
     with zipfile.ZipFile(source) as z:
         names = z.namelist()
         if "META-INF/neoforge.mods.toml" in names:
             t = tomllib.loads(z.read("META-INF/neoforge.mods.toml").decode("utf-8-sig"))
+            manifest = z.read("META-INF/MANIFEST.MF").decode(errors="ignore") if "META-INF/MANIFEST.MF" in names else ""
+            jar_version = next((l.split(":", 1)[1].strip() for l in manifest.splitlines() if l.startswith("Implementation-Version:")), "")
             for m in t.get("mods", []):
-                ids.add(m["modId"])
-                ids.update(m.get("provides", []))
+                version = str(m.get("version", "")).replace("${file.jarVersion}", jar_version)
+                mods.update({i: version for i in [m["modId"], *m.get("provides", [])]})
             for owner, entries in t.get("dependencies", {}).items():
-                deps += [(owner, d["modId"], d.get("side", "BOTH").upper()) for d in entries
-                         if d.get("type", "required").lower() == "required" and d.get("mandatory", True)]
-        for n in names:
-            if n.startswith("META-INF/jarjar/") and n.endswith(".jar"):
-                i, d = read_mods(io.BytesIO(z.read(n)))
-                ids |= i
+                deps += [(owner, d["modId"], d.get("side", "BOTH").upper(), d.get("type", "required").lower(), d.get("versionRange", "")) for d in entries]
+        if "META-INF/jarjar/metadata.json" in names:
+            for nested in json.loads(z.read("META-INF/jarjar/metadata.json"))["jars"]:
+                m, d = read_mods(io.BytesIO(z.read(nested["path"])))
+                mods = m | mods
                 deps += d
-    return ids, deps
+    return mods, deps
 
 
-def missing_deps(jars, side):
-    ids, deps = set(), []
+def version_key(v):
+    parts = [(1, int(x), "") if x.isdigit() else (0, 0, x.lower()) for x in re.findall(r"\d+|[a-zA-Z]+", v.split("+")[0])]
+    while parts and parts[-1] == (1, 0, ""):
+        parts.pop()
+    return parts + [(0.5, 0, "")]
+
+
+def in_range(version, spec):
+    """Maven version range; a bare version is only a recommendation and always matches."""
+    if not version or not re.search(r"[\[(]", spec):
+        return True
+    v = version_key(version)
+    for lo_inc, body, hi_inc in re.findall(r"([\[(])([^\])]*)([\])])", spec):
+        lo, _, hi = body.partition(",")
+        hi = hi if "," in body else lo
+        lo, hi = lo.strip(), hi.strip()
+        if (not lo or v > version_key(lo) or (lo_inc == "[" and v == version_key(lo))) and \
+           (not hi or v < version_key(hi) or (hi_inc == "]" and v == version_key(hi))):
+            return True
+    return False
+
+
+def dependency_problems(jars, side, platform):
+    mods, deps = dict(platform), []
     for j in jars:
-        i, d = read_mods(j)
-        ids |= i
+        m, d = read_mods(j)
+        mods |= m
         deps += d
-    return sorted({f"{o} needs {d}" for o, d, s in deps if s in ("BOTH", side) and d not in ids | PLATFORM})
+    problems = set()
+    for owner, dep, dep_side, kind, spec in deps:
+        if dep_side not in ("BOTH", side) or kind not in ("required", "optional", "incompatible"):
+            continue
+        if dep not in mods:
+            if kind == "required" and dep not in ("java", "forge"):
+                problems.add(f"{owner} needs {dep} {spec}")
+        elif kind == "incompatible":
+            if in_range(mods[dep], spec):
+                problems.add(f"{owner} is incompatible with {dep} {mods[dep]} {spec}")
+        elif dep == "minecraft" and mods[dep] == "1.21.1" and in_range("1.21", spec):
+            continue  # NeoForge loads 1.21 mods on 1.21.1
+        elif not in_range(mods[dep], spec):
+            problems.add(f"{owner} needs {dep} {spec}, pack has {mods[dep]}")
+    return sorted(problems)
 
 
 def boot(work, nf):
@@ -111,9 +147,9 @@ def main():
             files = list(pool.map(load, index["files"]))
         fetch(f"https://maven.neoforged.net/releases/net/neoforged/neoforge/{nf}/neoforge-{nf}-installer.jar", work / "installer.jar")
         scan([p for p, _ in files] + [work / "installer.jar"])
-        gaps = {"CLIENT": missing_deps([p for p, e in files if e["client"] != "unsupported"], "CLIENT"),
-                "SERVER": missing_deps([p for p, e in files if e["server"] != "unsupported"], "SERVER")}
-        print("missing dependencies:", gaps)
+        gaps = {side: dependency_problems([p for p, e in files if e[side.lower()] != "unsupported"], side, index["dependencies"])
+                for side in ("CLIENT", "SERVER")}
+        print("dependency problems:", gaps)
         shutil.rmtree(work / "client-mods")
         ok = not any(gaps.values()) and boot(work, nf)
         print("PASS" if ok else "FAIL", f"| {len(files)} mods, {sum(e['server'] != 'unsupported' for _, e in files)} on the server")

@@ -51,6 +51,17 @@ def index_entry(item):
             "env": env, "downloads": [f["url"]], "fileSize": f["size"]}
 
 
+def github_entry(mod):
+    """Index entry for a mod that is not on Modrinth; the file is checked against the sha256 in pack.json."""
+    url = f"https://github.com/{mod['repo']}/releases/download/{mod['tag']}/{mod['file']}"
+    req = urllib.request.Request(url, headers={"User-Agent": "modpack-builder/1.0"})
+    data = urllib.request.urlopen(req, timeout=60).read()
+    if hashlib.sha256(data).hexdigest() != mod["sha256"]:
+        raise SystemExit(f"{mod['file']}: sha256 differs from pack.json")
+    return {"path": f"mods/{mod['file']}", "hashes": {a: hashlib.new(a, data).hexdigest() for a in ("sha1", "sha512")},
+            "env": {"client": "required", "server": "required"}, "downloads": [url], "fileSize": len(data)}
+
+
 def main():
     spec = json.loads((ROOT / "pack.json").read_text())
     lock_path = ROOT / "pack.lock.json"
@@ -59,8 +70,9 @@ def main():
     slugs = [s for group in spec["mods"].values() for s in group]
     items = resolve(slugs, spec["minecraft"], pins, spec.get("exclude", ()))
     lock_path.write_text(json.dumps({i["slug"]: i["version"]["id"] for i in items}, indent=1, sort_keys=True) + "\n")
+    external = [github_entry(m) for m in spec.get("github", [])]
     index = {"formatVersion": 1, "game": "minecraft", "versionId": spec["version"], "name": spec["name"], "summary": spec["summary"],
-             "files": [index_entry(i) for i in items], "dependencies": {"minecraft": spec["minecraft"], "neoforge": spec["neoforge"]}}
+             "files": [index_entry(i) for i in items] + external, "dependencies": {"minecraft": spec["minecraft"], "neoforge": spec["neoforge"]}}
     out = ROOT / "dist" / f"{spec['name'].replace(' ', '-').replace(chr(39), '')}-{spec['version']}.mrpack"
     out.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
@@ -68,7 +80,7 @@ def main():
         for p in sorted((ROOT / "overrides").rglob("*")):
             if p.is_file():
                 z.write(p, "overrides/" + p.relative_to(ROOT / "overrides").as_posix())
-    print(f"{out.name}: {len(items)} mods ({sum(i['requested'] for i in items)} chosen, {sum(not i['requested'] for i in items)} dependencies)")
+    print(f"{out.name}: {len(items) + len(external)} mods ({sum(i['requested'] for i in items)} chosen, {len(external)} from GitHub, {sum(not i['requested'] for i in items)} dependencies)")
     for i in items:
         if not i["requested"]:
             print("  dep:", i["slug"])

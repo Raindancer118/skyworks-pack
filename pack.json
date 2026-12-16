@@ -1,6 +1,6 @@
 {
   "name": "Rain's Skyworks",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Create factories and airships for a small group. NeoForge 1.21.1.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -9,13 +9,17 @@
     "factory": ["create-ironworks", "create-ultimate-factory"],
     "energy": ["create-diesel-generators", "create-new-age"],
     "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas"],
-    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin"],
+    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "sophisticated-backpacks", "sophisticated-backpacks-create-integration"],
     "building": ["create-deco", "create-framed"],
     "quality-of-life": ["jei", "jade", "jade-sable-compat", "inventory-profiles-next", "simple-voice-chat", "xaeros-minimap", "xaeros-world-map"],
     "world": ["farmers-delight"],
     "undeclared-libraries": ["dragonlib", "architectury-api"],
     "performance": ["sodium", "immediatelyfast", "modernfix", "ferrite-core", "lithium", "entityculling", "dynamic-fps"]
   },
+  "github": [
+    {"repo": "vancevoj/neotinkers", "tag": "v40", "file": "NeoTinkers-1.21.1-3.12.1-v40.jar", "sha256": "1cf9a3f12125eb81a5db9e74d2d06e4ef51894be4cbdb3716607e76bcbf84bf4"},
+    {"repo": "vancevoj/neomantle", "tag": "v29", "file": "NeoMantle-1.21.1-1.21.0-v29.jar", "sha256": "19f684779521d448bc65682de9b21bd05fa309be59885c387a6756522228a551"}
+  ],
   "pins": {"sodium": "uMOpc5uV"},
   "exclude": ["iris-flw-compat", "iris"]
 }

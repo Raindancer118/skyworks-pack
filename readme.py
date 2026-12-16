@@ -14,8 +14,8 @@ CARDS = ROOT / "cards"
 # font size and wraps the text on phones instead of shrinking as a whole. The 10px below the card are the gap to the next.
 SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="122">
 <style>
-.card {{ box-sizing: border-box; height: 112px; padding: 0 20px; display: flex; align-items: center; gap: 20px; border-radius: 12px; background: #f0f2f5; color: #1f2328; font: 17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }}
-img {{ width: 80px; height: 80px; flex: none; border-radius: 10px; }}
+.card {{ box-sizing: border-box; height: 112px; padding: 0 20px; display: flex; align-items: center; gap: 20px; border-radius: 8px; background: #f0f2f5; color: #1f2328; font: 17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }}
+img {{ width: 80px; height: 80px; flex: none; border-radius: 7px; }}
 b {{ display: block; font-size: 21px; line-height: 1.35; }}
 @media (max-width: 600px) {{
   .card {{ padding: 0 14px; gap: 14px; font-size: 14px; line-height: 1.35; }}

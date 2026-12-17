@@ -45,7 +45,8 @@ def resolve(slugs, mc, pins, exclude=()):
 def index_entry(item):
     f = next((f for f in item["version"]["files"] if f["primary"]), item["version"]["files"][0])
     client, server = item["env"]
-    env = {"client": "unsupported" if client == "unsupported" else "required",
+    # Modrinth calls Lithostitched server-only, but Terralith needs it on the client too, so never drop a dependency there.
+    env = {"client": "unsupported" if client == "unsupported" and item["requested"] else "required",
            "server": "unsupported" if server == "unsupported" else ("required" if server == "required" else "optional")}
     return {"path": f"mods/{f['filename']}", "hashes": {"sha1": f["hashes"]["sha1"], "sha512": f["hashes"]["sha512"]},
             "env": env, "downloads": [f["url"]], "fileSize": f["size"]}

@@ -100,8 +100,18 @@ def dependency_problems(jars, side, platform):
     return sorted(problems)
 
 
+def lost_overrides(work):
+    """Mods silently reset config values they do not accept, so compare after the boot."""
+    def missing(want, have):
+        return any(missing(v, have.get(k, {})) if isinstance(v, dict) else have.get(k) != v for k, v in want.items())
+    root = ROOT / "overrides"
+    return [str(p.relative_to(root)) for p in root.rglob("*.toml")
+            if missing(tomllib.loads(p.read_text()), tomllib.loads((work / p.relative_to(root)).read_text()))]
+
+
 def boot(work, nf):
     subprocess.run([JAVA, f"-Djava.io.tmpdir={work}", "-jar", "installer.jar", "--installServer", str(work)], cwd=work, check=True, capture_output=True, timeout=600)
+    shutil.copytree(ROOT / "overrides", work, dirs_exist_ok=True)
     (work / "eula.txt").write_text("eula=true\n")
     (work / "server.properties").write_text("online-mode=false\nserver-ip=127.0.0.1\nlevel-seed=1\nview-distance=8\nsimulation-distance=6\nserver-port=25599\n")
     log, start, peak, ok = work / "out.log", time.time(), 0, False
@@ -125,11 +135,14 @@ def boot(work, nf):
             except subprocess.TimeoutExpired: p.kill(); ok = False
     text = log.read_text(errors="ignore")
     (ROOT / "dist" / "last-server.log").write_text(text)
+    for p in (ROOT / "overrides").rglob("*.toml"):
+        print(f"{p.name}: {(work / p.relative_to(ROOT / 'overrides')).stat().st_size} bytes after boot")
     print(f"peak RSS: {peak / 1048576:.2f} GiB (heap limit {HEAP})")
     bad = [l for l in text.splitlines() if "/ERROR]" in l or "/FATAL]" in l]
     print(f"{len(bad)} ERROR lines"); print("\n".join(b[:260] for b in bad[:25]))
     if not ok: print(text[-4000:])
-    return ok
+    if lost := lost_overrides(work): print("overrides reset by a mod:", lost)
+    return ok and not lost
 
 
 def main():

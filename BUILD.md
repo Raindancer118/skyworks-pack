@@ -5,6 +5,8 @@
 - `undeclared-libraries`: Railways Navigator needs DragonLib, DragonLib needs Architectury. Neither says so on Modrinth.
 - `pins`: newer Sodium releases reject the Veil version bundled with Sable.
 - `github`: mods that are not on Modrinth, checked against their sha256. SlimeKnights has no Tinkers' Construct for 1.21.1, so the pack uses the unofficial port Neo Tinkers' with the Neo Mantle version its release notes name.
+- AeroPortals is only on CurseForge, which an .mrpack may not link to. An unmodified copy is in this repo's `mods` release; its licence allows that with the notice in the release text.
+- `overrides/config/aeroportals-server.toml` turns on jumps with a nether portal built into the ship. On a server, copy it to `config/` by hand.
 - `exclude`: Modrinth lists Iris (via `iris-flw-compat`) as required for Deep Seas, but the jar does not declare it. Aeronautics also renders wrong with shader packs.
 - Server: give Simple Voice Chat its own UDP port. On the game port it fails to bind and stops the server.
 - `python3 readme.py` builds `README.md` and `cards/` from `cards.json`. It stops if a mod in the pack has no card.

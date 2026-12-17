@@ -51,7 +51,7 @@ def icon(url):
 def main():
     mods = json.loads((ROOT / "cards.json").read_text())
     pack = json.loads((ROOT / "pack.json").read_text())
-    expected = set(json.loads((ROOT / "pack.lock.json").read_text())) | {g["repo"].split("/")[1] for g in pack["github"]}
+    expected = set(json.loads((ROOT / "pack.lock.json").read_text())) | {g.get("id", g["repo"].split("/")[1]) for g in pack["github"]}
     if diff := expected ^ {m["id"] for m in mods}:
         raise SystemExit(f"cards.json does not match the pack: {sorted(diff)}")
 

@@ -1,0 +1,10 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "noriskfix"
+version = "0.1.0"
+displayName = "NoRisk Fix"
+authors = "Raindancer118"
+description = "Stops terrain from flickering when the NoRisk Client runs together with Distant Horizons."

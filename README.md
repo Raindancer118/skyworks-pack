@@ -28,6 +28,8 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://github.com/vancevoj/neotinkers"><img src="cards/neotinkers.svg" width="100%" alt="Neo Tinkers&#x27;: Tinkers&#x27; Construct: Metall schmelzen, gießen und eigene Werkzeuge bauen."></a>
 <a href="https://modrinth.com/mod/sophisticated-backpacks"><img src="cards/sophisticated-backpacks.svg" width="100%" alt="Sophisticated Backpacks: Färbbare Rucksäcke, die man hinstellen und ausbauen kann."></a>
 <a href="https://modrinth.com/mod/sophisticated-backpacks-create-integration"><img src="cards/sophisticated-backpacks-create-integration.svg" width="100%" alt="Sophisticated Backpacks Create Integration: Damit funktionieren die Rucksäcke auch auf fahrenden Bauten."></a>
+<a href="https://modrinth.com/mod/tectonic"><img src="cards/tectonic.svg" width="100%" alt="Tectonic: Echte Kontinente, riesige Gebirge und tiefe Ozeane mit Inseln dazwischen."></a>
+<a href="https://modrinth.com/mod/terralith"><img src="cards/terralith.svg" width="100%" alt="Terralith: Fast 100 neue Biome, dazu Vulkane, Schluchten und Himmelsinseln."></a>
 <a href="https://modrinth.com/mod/farmers-delight"><img src="cards/farmers-delight.svg" width="100%" alt="Farmer&#x27;s Delight: Mehr Gemüse, eine richtige Küche und viele neue Gerichte."></a>
 <a href="https://modrinth.com/mod/slice-and-dice"><img src="cards/slice-and-dice.svg" width="100%" alt="Create Slice &amp; Dice: Automatisiert das Schneiden und Kochen aus Farmer&#x27;s Delight mit Create."></a>
 <a href="https://modrinth.com/mod/jei"><img src="cards/jei.svg" width="100%" alt="Just Enough Items: Zeigt zu jedem Item, wie man es herstellt und wofür man es braucht."></a>
@@ -56,5 +58,6 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/libipn"><img src="cards/libipn.svg" width="100%" alt="libIPN: Bibliothek für Inventory Profiles Next."></a>
 <a href="https://modrinth.com/mod/mezzconfig"><img src="cards/mezzconfig.svg" width="100%" alt="MezzConfig: Bibliothek für die Einstellungen von Just Enough Items."></a>
 <a href="https://modrinth.com/mod/kotlin-for-forge"><img src="cards/kotlin-for-forge.svg" width="100%" alt="Kotlin for Forge: Bibliothek für Mods, die in Kotlin geschrieben sind."></a>
+<a href="https://modrinth.com/mod/lithostitched"><img src="cards/lithostitched.svg" width="100%" alt="Lithostitched: Bibliothek für Tectonic und Terralith."></a>
 
 Wie das Pack gebaut und getestet wird, steht in [BUILD.md](BUILD.md).

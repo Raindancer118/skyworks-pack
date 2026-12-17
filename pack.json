@@ -1,12 +1,12 @@
 {
   "name": "Rain's Skyworks",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "summary": "Create factories and airships for a small group. NeoForge 1.21.1.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": {
     "core": ["create", "sable", "create-aeronautics"],
-    "factory": ["create-ironworks", "create-ultimate-factory"],
+    "factory": ["create-ironworks", "create-ultimate-factory", "create-enchantment-industry"],
     "energy": ["create-diesel-generators", "create-new-age"],
     "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas"],
     "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "sophisticated-backpacks", "sophisticated-backpacks-create-integration"],

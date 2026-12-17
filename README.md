@@ -13,6 +13,7 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/create-deep-seas"><img src="cards/create-deep-seas.svg" width="100%" alt="Create Deep Seas: U-Boote und Boote zum Selberbauen."></a>
 <a href="https://modrinth.com/mod/create-ironworks"><img src="cards/create-ironworks.svg" width="100%" alt="Create: Ironworks: Zinn, Bronze und Stahl, dazu passende Werkzeuge und Rüstungen."></a>
 <a href="https://modrinth.com/mod/create-ultimate-factory"><img src="cards/create-ultimate-factory.svg" width="100%" alt="Create: Ultimate Factory: 30 neue Rezepte, um noch mehr Rohstoffe automatisch herzustellen."></a>
+<a href="https://modrinth.com/mod/create-enchantment-industry"><img src="cards/create-enchantment-industry.svg" width="100%" alt="Create: Enchantment Industry: Macht Erfahrung flüssig und verzaubert Items automatisch am Fließband."></a>
 <a href="https://modrinth.com/mod/create-diesel-generators"><img src="cards/create-diesel-generators.svg" width="100%" alt="Create: Diesel Generators: Erdöl fördern, zu Diesel raffinieren und damit Motoren antreiben."></a>
 <a href="https://modrinth.com/mod/create-new-age"><img src="cards/create-new-age.svg" width="100%" alt="Create: New Age: Strom für Create: Generatoren, Leitungen und Elektromotoren."></a>
 <a href="https://modrinth.com/mod/create-railways-navigator"><img src="cards/create-railways-navigator.svg" width="100%" alt="Create Railways Navigator: Fahrplanauskunft und bessere Anzeigetafeln für euer Zugnetz."></a>
@@ -42,6 +43,7 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/sable"><img src="cards/sable.svg" width="100%" alt="Sable: Die Technik hinter den bewegten Bauten von Create Aeronautics."></a>
 <a href="https://github.com/vancevoj/neomantle"><img src="cards/neomantle.svg" width="100%" alt="Neo Mantle: Bibliothek für Neo Tinkers&#x27;."></a>
 <a href="https://modrinth.com/mod/sophisticated-core"><img src="cards/sophisticated-core.svg" width="100%" alt="Sophisticated Core: Bibliothek für die Sophisticated Backpacks."></a>
+<a href="https://modrinth.com/mod/create-dragons-plus"><img src="cards/create-dragons-plus.svg" width="100%" alt="Create: Dragons Plus: Bibliothek für die Enchantment Industry."></a>
 <a href="https://modrinth.com/mod/dragonlib"><img src="cards/dragonlib.svg" width="100%" alt="DragonLib: Bibliothek für den Railways Navigator."></a>
 <a href="https://modrinth.com/mod/architectury-api"><img src="cards/architectury-api.svg" width="100%" alt="Architectury API: Bibliothek für DragonLib."></a>
 <a href="https://modrinth.com/mod/libipn"><img src="cards/libipn.svg" width="100%" alt="libIPN: Bibliothek für Inventory Profiles Next."></a>

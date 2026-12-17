@@ -11,6 +11,7 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/create-propulsion-simulated"><img src="cards/create-propulsion-simulated.svg" width="100%" alt="Create Propulsion: Simulated: Triebwerke und weitere Antriebe für alles, was ihr mit Aeronautics baut."></a>
 <a href="https://modrinth.com/mod/create-aeroworks"><img src="cards/create-aeroworks.svg" width="100%" alt="Create: Aeroworks: Joystick und Gyroskop, damit sich Fluggeräte besser steuern lassen."></a>
 <a href="https://modrinth.com/mod/create-deep-seas"><img src="cards/create-deep-seas.svg" width="100%" alt="Create Deep Seas: U-Boote und Boote zum Selberbauen."></a>
+<a href="https://modrinth.com/mod/create-jetpack"><img src="cards/create-jetpack.svg" width="100%" alt="Create Jetpack: Ein Jetpack, das mit der Druckluft aus dem Backtank fliegt."></a>
 <a href="https://modrinth.com/mod/create-ironworks"><img src="cards/create-ironworks.svg" width="100%" alt="Create: Ironworks: Zinn, Bronze und Stahl, dazu passende Werkzeuge und Rüstungen."></a>
 <a href="https://modrinth.com/mod/create-ultimate-factory"><img src="cards/create-ultimate-factory.svg" width="100%" alt="Create: Ultimate Factory: 30 neue Rezepte, um noch mehr Rohstoffe automatisch herzustellen."></a>
 <a href="https://modrinth.com/mod/create-enchantment-industry"><img src="cards/create-enchantment-industry.svg" width="100%" alt="Create: Enchantment Industry: Macht Erfahrung flüssig und verzaubert Items automatisch am Fließband."></a>
@@ -19,12 +20,15 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/create-railways-navigator"><img src="cards/create-railways-navigator.svg" width="100%" alt="Create Railways Navigator: Fahrplanauskunft und bessere Anzeigetafeln für euer Zugnetz."></a>
 <a href="https://modrinth.com/mod/create-storage-neo-forge"><img src="cards/create-storage-neo-forge.svg" width="100%" alt="Create: Storage: Lagerboxen und Rucksäcke im Create-Look."></a>
 <a href="https://modrinth.com/mod/create-let-the-adventure-begin"><img src="cards/create-let-the-adventure-begin.svg" width="100%" alt="Create: Let The Adventure Begin: Neue Bauwerke im Create-Stil, die ihr in der Welt entdecken könnt."></a>
+<a href="https://modrinth.com/mod/create-structures-arise"><img src="cards/create-structures-arise.svg" width="100%" alt="Create: Structures Arise: 28 weitere Create-Bauwerke, die in der Welt verteilt sind."></a>
 <a href="https://modrinth.com/mod/create-deco"><img src="cards/create-deco.svg" width="100%" alt="Create Deco: Deko für Fabriken, zum Beispiel Geländer, Lampen und Metallblöcke."></a>
 <a href="https://modrinth.com/mod/create-framed"><img src="cards/create-framed.svg" width="100%" alt="Create: Framed: Mehr Varianten vom gerahmten Glas."></a>
+<a href="https://modrinth.com/mod/create-pattern-schematics"><img src="cards/create-pattern-schematics.svg" width="100%" alt="Create: Pattern Schematics: Baupläne, die sich wiederholen, zum Beispiel für lange Brücken und Tunnel."></a>
 <a href="https://github.com/vancevoj/neotinkers"><img src="cards/neotinkers.svg" width="100%" alt="Neo Tinkers&#x27;: Tinkers&#x27; Construct: Metall schmelzen, gießen und eigene Werkzeuge bauen."></a>
 <a href="https://modrinth.com/mod/sophisticated-backpacks"><img src="cards/sophisticated-backpacks.svg" width="100%" alt="Sophisticated Backpacks: Färbbare Rucksäcke, die man hinstellen und ausbauen kann."></a>
 <a href="https://modrinth.com/mod/sophisticated-backpacks-create-integration"><img src="cards/sophisticated-backpacks-create-integration.svg" width="100%" alt="Sophisticated Backpacks Create Integration: Damit funktionieren die Rucksäcke auch auf fahrenden Bauten."></a>
 <a href="https://modrinth.com/mod/farmers-delight"><img src="cards/farmers-delight.svg" width="100%" alt="Farmer&#x27;s Delight: Mehr Gemüse, eine richtige Küche und viele neue Gerichte."></a>
+<a href="https://modrinth.com/mod/slice-and-dice"><img src="cards/slice-and-dice.svg" width="100%" alt="Create Slice &amp; Dice: Automatisiert das Schneiden und Kochen aus Farmer&#x27;s Delight mit Create."></a>
 <a href="https://modrinth.com/mod/jei"><img src="cards/jei.svg" width="100%" alt="Just Enough Items: Zeigt zu jedem Item, wie man es herstellt und wofür man es braucht."></a>
 <a href="https://modrinth.com/mod/sprawlcrafting"><img src="cards/sprawlcrafting.svg" width="100%" alt="Sprawl Crafting: Baut beim Craften alle Zwischenschritte automatisch mit, wie in Factorio."></a>
 <a href="https://modrinth.com/mod/inventory-profiles-next"><img src="cards/inventory-profiles-next.svg" width="100%" alt="Inventory Profiles Next: Sortiert Inventar und Kisten auf Knopfdruck."></a>
@@ -32,6 +36,8 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/jade-sable-compat"><img src="cards/jade-sable-compat.svg" width="100%" alt="Jade Sable Compat: Lässt Jade auch auf Luftschiffen und bewegten Bauten funktionieren."></a>
 <a href="https://modrinth.com/mod/xaeros-minimap"><img src="cards/xaeros-minimap.svg" width="100%" alt="Xaero&#x27;s Minimap: Minikarte in der Ecke mit eigenen Wegpunkten."></a>
 <a href="https://modrinth.com/mod/xaeros-world-map"><img src="cards/xaeros-world-map.svg" width="100%" alt="Xaero&#x27;s World Map: Große Weltkarte mit allem, was ihr schon erkundet habt."></a>
+<a href="https://modrinth.com/mod/distanthorizons"><img src="cards/distanthorizons.svg" width="100%" alt="Distant Horizons: Riesige Sichtweite: Berge und Küsten sind schon von Weitem zu sehen."></a>
+<a href="https://modrinth.com/mod/ssrd"><img src="cards/ssrd.svg" width="100%" alt="Separate Sable Render Distance: Macht auch Luftschiffe in der Ferne sichtbar, zusammen mit Distant Horizons."></a>
 <a href="https://modrinth.com/mod/simple-voice-chat"><img src="cards/simple-voice-chat.svg" width="100%" alt="Simple Voice Chat: Sprachchat im Spiel: Wer näher steht, ist lauter."></a>
 <a href="https://modrinth.com/mod/sodium"><img src="cards/sodium.svg" width="100%" alt="Sodium: Schnellere Grafik und deutlich mehr FPS."></a>
 <a href="https://modrinth.com/mod/immediatelyfast"><img src="cards/immediatelyfast.svg" width="100%" alt="ImmediatelyFast: Beschleunigt die Darstellung von Menüs, Texten und Objekten."></a>

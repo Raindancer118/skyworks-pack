@@ -7,6 +7,8 @@
 - `github`: mods that are not on Modrinth, checked against their sha256. SlimeKnights has no Tinkers' Construct for 1.21.1, so the pack uses the unofficial port Neo Tinkers' with the Neo Mantle version its release notes name.
 - AeroPortals is only on CurseForge, which an .mrpack may not link to. An unmodified copy is in this repo's `mods` release; its licence allows that with the notice in the release text.
 - `overrides/config/aeroportals-server.toml` turns on jumps with a nether portal built into the ship. On a server, copy it to `config/` by hand.
+- `norisk-fix/` is our own client mod against flicker with the NoRisk Client and Distant Horizons. `norisk-fix/build.sh` builds it; upload the jar to the `mods` release and put its sha256 in `pack.json`.
+- `overrides/config/fml.toml` makes Enchantment Industry load after Create. Without it the game sometimes fails to start with `unbound value create:sand_paper`. On a server, copy it by hand too.
 - `exclude`: Modrinth lists Iris (via `iris-flw-compat`) as required for Deep Seas, but the jar does not declare it. Aeronautics also renders wrong with shader packs.
 - Server: give Simple Voice Chat its own UDP port. On the game port it fails to bind and stops the server.
 - `python3 readme.py` builds `README.md` and `cards/` from `cards.json`. It stops if a mod in the pack has no card.

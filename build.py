@@ -60,7 +60,7 @@ def github_entry(mod):
     if hashlib.sha256(data).hexdigest() != mod["sha256"]:
         raise SystemExit(f"{mod['file']}: sha256 differs from pack.json")
     return {"path": f"mods/{mod['file']}", "hashes": {a: hashlib.new(a, data).hexdigest() for a in ("sha1", "sha512")},
-            "env": {"client": "required", "server": "required"}, "downloads": [url], "fileSize": len(data)}
+            "env": {"client": "required", "server": mod.get("server", "required")}, "downloads": [url], "fileSize": len(data)}
 
 
 def main():

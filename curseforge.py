@@ -4,7 +4,7 @@
 Needs CURSEFORGE_API_KEY (console.curseforge.com) to look up mods, unless curseforge.lock.json already covers them.
 Upload needs CURSEFORGE_TOKEN (author API token) and CURSEFORGE_PROJECT_ID.
 """
-import hashlib, io, json, os, sys, time, urllib.error, urllib.request, zipfile
+import hashlib, json, os, sys, time, urllib.error, urllib.request, zipfile
 from pathlib import Path
 
 import build
@@ -14,8 +14,8 @@ LOCK = ROOT / "curseforge.lock.json"
 API = "https://api.curseforge.com/v1"
 GAME_MINECRAFT = 432
 LOADER_NEOFORGE = 6
-# Upload API ids (https://minecraft.curseforge.com/api/game/versions): Minecraft 1.21.1, NeoForge, Java 21
-UPLOAD_VERSIONS = [11779, 10150, 11135]
+# Upload API ids (https://minecraft.curseforge.com/api/game/versions): Minecraft 1.21.1, NeoForge. Java 21 is rejected for modpacks.
+UPLOAD_VERSIONS = [11779, 10150]
 
 
 def murmur2(data: bytes) -> int:
@@ -165,15 +165,11 @@ def upload(path, spec, omitted):
     meta = {"changelog": changelog(spec, omitted), "changelogType": "text", "displayName": f"{spec['name']} {spec['version']}",
             "gameVersions": UPLOAD_VERSIONS, "releaseType": "beta"}
     boundary = hashlib.sha1(os.urandom(16)).hexdigest()
-    body = io.BytesIO()
-    for name, value, filename in (("metadata", json.dumps(meta), None), ("file", path.read_bytes(), path.name)):
-        body.write(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"" + (f"; filename=\"{filename}\"" if filename else "") + "\r\n")
-        body.write("Content-Type: application/zip\r\n" if filename else "")
-        body.write("\r\n")
-        body.write(value if isinstance(value, bytes) else value.encode())
-        body.write(b"\r\n")
-    body.write(f"--{boundary}--\r\n".encode())
-    req = urllib.request.Request(f"https://minecraft.curseforge.com/api/projects/{project}/upload-file", body.getvalue(),
+    parts = (("metadata", None, "application/json", json.dumps(meta).encode()), ("file", path.name, "application/zip", path.read_bytes()))
+    body = b"".join(
+        f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"'.encode() + (f'; filename="{filename}"'.encode() if filename else b"")
+        + f"\r\nContent-Type: {ctype}\r\n\r\n".encode() + data + b"\r\n" for name, filename, ctype, data in parts) + f"--{boundary}--\r\n".encode()
+    req = urllib.request.Request(f"https://minecraft.curseforge.com/api/projects/{project}/upload-file", body,
                                  headers={"X-Api-Token": token, "Content-Type": f"multipart/form-data; boundary={boundary}", "User-Agent": "modpack-builder/1.0"})
     print("uploaded, file id", json.load(urllib.request.urlopen(req, timeout=300))["id"])
 

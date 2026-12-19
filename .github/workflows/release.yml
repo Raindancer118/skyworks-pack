@@ -11,7 +11,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Tag matches pack version
         run: test "$(jq -r .version pack.json)" = "$GITHUB_REF_NAME"
+      - run: python3 tests/test_curseforge.py
       - run: python3 build.py
-      - run: gh release create "$GITHUB_REF_NAME" dist/*.mrpack --title "Rain's Skyworks $GITHUB_REF_NAME" --prerelease --notes "Import the .mrpack in Prism Launcher or the Modrinth App. NeoForge 1.21.1, Java 21."
+      - name: CurseForge pack
+        run: python3 curseforge.py ${{ vars.CURSEFORGE_PROJECT_ID && '--upload' || '' }}
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+      - run: gh release create "$GITHUB_REF_NAME" dist/*.mrpack dist/*-curseforge.zip --title "Rain's Skyworks $GITHUB_REF_NAME" --prerelease --notes "Import the .mrpack in Prism Launcher or the Modrinth App. NeoForge 1.21.1, Java 21."
         env:
           GH_TOKEN: ${{ github.token }}

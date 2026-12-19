@@ -52,24 +52,36 @@ def index_entry(item):
             "env": env, "downloads": [f["url"]], "fileSize": f["size"]}
 
 
-def github_entry(mod):
-    """Index entry for a mod that is not on Modrinth; the file is checked against the sha256 in pack.json."""
+def fetch_github(mod):
+    """Downloads a GitHub release file and checks it against the sha256 in pack.json."""
     url = f"https://github.com/{mod['repo']}/releases/download/{mod['tag']}/{mod['file']}"
     req = urllib.request.Request(url, headers={"User-Agent": "modpack-builder/1.0"})
     data = urllib.request.urlopen(req, timeout=60).read()
     if hashlib.sha256(data).hexdigest() != mod["sha256"]:
         raise SystemExit(f"{mod['file']}: sha256 differs from pack.json")
+    return url, data
+
+
+def github_entry(mod):
+    """Index entry for a mod that is not on Modrinth."""
+    url, data = fetch_github(mod)
     return {"path": f"mods/{mod['file']}", "hashes": {a: hashlib.new(a, data).hexdigest() for a in ("sha1", "sha512")},
             "env": {"client": "required", "server": mod.get("server", "required")}, "downloads": [url], "fileSize": len(data)}
 
 
-def main():
+def load(update=False):
+    """Reads pack.json and resolves it on Modrinth (honouring pack.lock.json unless update)."""
     spec = json.loads((ROOT / "pack.json").read_text())
     lock_path = ROOT / "pack.lock.json"
-    pins = json.loads(lock_path.read_text()) if "--update" not in sys.argv and lock_path.exists() else {}
+    pins = json.loads(lock_path.read_text()) if not update and lock_path.exists() else {}
     pins |= spec.get("pins", {})
     slugs = [s for group in spec["mods"].values() for s in group]
-    items = resolve(slugs, spec["minecraft"], pins, spec.get("exclude", ()))
+    return spec, resolve(slugs, spec["minecraft"], pins, spec.get("exclude", ()))
+
+
+def main():
+    lock_path = ROOT / "pack.lock.json"
+    spec, items = load("--update" in sys.argv)
     lock_path.write_text(json.dumps({i["slug"]: i["version"]["id"] for i in items}, indent=1, sort_keys=True) + "\n")
     external = [github_entry(m) for m in spec.get("github", [])]
     index = {"formatVersion": 1, "game": "minecraft", "versionId": spec["version"], "name": spec["name"], "summary": spec["summary"],

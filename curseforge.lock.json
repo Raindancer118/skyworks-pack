@@ -1,0 +1,394 @@
+{
+ "05d47e5f723456ebe2058f39dd6baab1f9516f87": {
+  "file": "Create-Structures-Arise-1.21.1-NeoForge-176.49.49.jar",
+  "ids": [
+   1010066,
+   8837992
+  ],
+  "slug": "create-structures-arise"
+ },
+ "0e97e49837bed766e6f28a4c95b04885d6acc353": {
+  "file": "create-1.21.1-6.0.10.jar",
+  "ids": [
+   328085,
+   7963363
+  ],
+  "slug": "create"
+ },
+ "102e89bb34be37f7e856d8f27903bcb67d08dc8e": {
+  "file": "createpropulsion-2.1.jar",
+  "ids": [
+   1522736,
+   9949658
+  ],
+  "slug": "create-propulsion-simulated"
+ },
+ "1757289be21ed18db5b0d90703fa3db1b2de5693": {
+  "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+  "ids": [
+   394468,
+   8756580
+  ],
+  "slug": "sodium"
+ },
+ "193449ca13cf0944c5d818a9b3e19ea2c20fb7e6": {
+  "file": "aeroportals-1.21.1-1.4.1.jar",
+  "ids": [
+   1549100,
+   10356676
+  ],
+  "slug": "aeroportals"
+ },
+ "222c998ffc62cd734e1318134c7f182c68f2b527": {
+  "file": "createframed-1.21.1-1.8.2.jar",
+  "ids": [
+   953126,
+   8394637
+  ],
+  "slug": "create-framed"
+ },
+ "27675ddfcb8cc37e6ea1ab6c15051c7949d94657": {
+  "file": "FarmersDelight-1.21.1-1.3.4.jar",
+  "ids": [
+   398521,
+   8765184
+  ],
+  "slug": "farmers-delight"
+ },
+ "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f": {
+  "file": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+  "ids": [
+   317780,
+   9067277
+  ],
+  "slug": "xaeros-world-map"
+ },
+ "328f31441b8f439681a9e58bc3a9e9a8735a8ed0": {
+  "file": "SSRD-2.1.1-beta-1.21.1.jar",
+  "ids": [
+   1853829,
+   10063064
+  ],
+  "slug": "ssrd"
+ },
+ "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e": {
+  "file": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+  "ids": [
+   335493,
+   7546938
+  ],
+  "slug": "dynamic-fps"
+ },
+ "3866f51e2d4ccc64e0920dbba440c12aa665a28f": {
+  "file": "sprawlcrafting-2.0.0+mc1.21.1-neoforge.jar",
+  "ids": [
+   1575622,
+   9782540
+  ],
+  "slug": "sprawlcrafting"
+ },
+ "394ceee6751bb4139972337828d6b2fb61272a85": {
+  "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+  "ids": [
+   790626,
+   9861439
+  ],
+  "slug": "modernfix"
+ },
+ "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0": {
+  "file": "voicechat-neoforge-1.21.1-2.6.22.jar",
+  "ids": [
+   416089,
+   8601207
+  ],
+  "slug": "simple-voice-chat"
+ },
+ "4ad5c181c805a548e15892500b07c0c0f88f0734": {
+  "file": "create-enchantment-industry-2.4.2.jar",
+  "ids": [
+   688768,
+   8241347
+  ],
+  "slug": "create-enchantment-industry"
+ },
+ "551e8e2aa3498b506cc949a74606cdc0380e5e00": {
+  "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+  "ids": [
+   263420,
+   9067173
+  ],
+  "slug": "xaeros-minimap"
+ },
+ "646dace27624ac08ad8d229fe15f6601a8b7fbb2": {
+  "file": "architectury-13.0.12-neoforge.jar",
+  "ids": [
+   419699,
+   9608861
+  ],
+  "slug": "architectury-api"
+ },
+ "6646ca07ee59ceb2545d3301e396a100401f4537": {
+  "file": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+  "ids": [
+   508933,
+   10154168
+  ],
+  "slug": "distanthorizons"
+ },
+ "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb": {
+  "file": "CreateDragonsPlus-1.11.9.jar",
+  "ids": [
+   1216624,
+   8900055
+  ],
+  "slug": "create-dragons-plus"
+ },
+ "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604": {
+  "file": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+  "ids": [
+   448233,
+   10144400
+  ],
+  "slug": "entityculling"
+ },
+ "849df57070ffa75c2446b9c460d03f6b49fa089e": {
+  "file": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+  "ids": [
+   905861,
+   8215216
+  ],
+  "slug": "create-new-age"
+ },
+ "88cdded5b617e19b4d2676948b5550699de23578": {
+  "file": "lithostitched-1.8.1-neoforge-21.1.jar",
+  "ids": [
+   936015,
+   9170709
+  ],
+  "slug": "lithostitched"
+ },
+ "88ee316e68900080b017f60c12162e2731924cf8": {
+  "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
+  "ids": [
+   324717,
+   8591319
+  ],
+  "slug": "jade"
+ },
+ "93d9eff58b46c6953e907d071e6be4e3ce07be38": {
+  "file": "createdeco-2.1.3.jar",
+  "ids": [
+   509285,
+   7943181
+  ],
+  "slug": "create-deco"
+ },
+ "93e12d7febbe8b032b8609a5994db90a928cf556": {
+  "file": "createdieselgenerators-1.21.1-1.3.16.jar",
+  "ids": [
+   869316,
+   9739370
+  ],
+  "slug": "create-diesel-generators"
+ },
+ "9563692efb708b6b568df27a01ec52f6311928ef": {
+  "file": "ferritecore-7.0.3-neoforge.jar",
+  "ids": [
+   429235,
+   7524151
+  ],
+  "slug": "ferrite-core"
+ },
+ "97212e45c963730bbfc7c44780df99317814c21b": {
+  "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+  "ids": [
+   360438,
+   8330365
+  ],
+  "slug": "lithium"
+ },
+ "9ccf250d2fa167a4b12634a0b273510b26e4f2de": {
+  "file": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+  "ids": [
+   1689768,
+   10304554
+  ],
+  "slug": "mezzconfig"
+ },
+ "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5": {
+  "file": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+  "ids": [
+   935929,
+   9870420
+  ],
+  "slug": "create-railways-navigator"
+ },
+ "b09d7c0820c233ea34af54d0a3ab7ed510b32dcc": {
+  "file": "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+  "ids": [
+   495267,
+   7810574
+  ],
+  "slug": "inventory-profiles-next"
+ },
+ "b1aaaf64423d9e80aa750c71de426f6aaa33989e": {
+  "file": "create_submarine-3.3.0.jar",
+  "ids": [
+   1533137,
+   9042070
+  ],
+  "slug": "create-deep-seas"
+ },
+ "b1d5563f4e3db9ec4a4a2b371560aa171d6de237": {
+  "file": "kotlinforforge-5.13.0-all.jar",
+  "ids": [
+   351264,
+   9641139
+  ],
+  "slug": "kotlin-for-forge"
+ },
+ "baab9e8cae3d2b77b5e172b5694e465ee9f30d4a": {
+  "file": "libIPN-neoforge-1.21.1-6.6.3.jar",
+  "ids": [
+   679177,
+   7810552
+  ],
+  "slug": "libipn"
+ },
+ "beb78d81a4d5768780c8566fa869ced5dbe08263": {
+  "file": "sablejade-1.3.0.jar",
+  "ids": [
+   1530988,
+   8681404
+  ],
+  "slug": "jade-sable-compat"
+ },
+ "bfb645d12c0f498906beeba43227a92f8d4107ea": {
+  "file": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+  "ids": [
+   618298,
+   10157968
+  ],
+  "slug": "sophisticated-core"
+ },
+ "bfcb12d13465caf6743f200fbd755b72705011e4": {
+  "file": "sliceanddice-4.3.4-neoforge.jar",
+  "ids": [
+   659674,
+   8929365
+  ],
+  "slug": "slice-and-dice"
+ },
+ "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb": {
+  "file": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+  "ids": [
+   422301,
+   10219337
+  ],
+  "slug": "sophisticated-backpacks"
+ },
+ "c9b0802126a463af3670143c2fd8d0cfef58d1ae": {
+  "file": "create_ironworks-4.0.3-neoforge-1.21.1.jar",
+  "ids": [
+   1068172,
+   7758311
+  ],
+  "slug": "create-ironworks"
+ },
+ "ca7227b30334cb50117efe5cf76a01772e053eed": {
+  "file": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
+  "ids": [
+   946163,
+   9119903
+  ],
+  "slug": "dragonlib"
+ },
+ "cbd949c62723d805c2ab019def6e6718c50037b8": {
+  "file": "create_jetpack-forge-5.2.1.jar",
+  "ids": [
+   655608,
+   8545274
+  ],
+  "slug": "create-jetpack"
+ },
+ "cf46f7e8c1511f170abcdbee739944f0540549bf": {
+  "file": "sable-neoforge-1.21.1-2.0.6.jar",
+  "ids": [
+   1312371,
+   9043865
+  ],
+  "slug": "sable"
+ },
+ "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224": {
+  "file": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+  "ids": [
+   513688,
+   8222737
+  ],
+  "slug": "terralith"
+ },
+ "db15156eec4320c2997c4dd4948119472de01224": {
+  "file": "tectonic-3.0.28-neoforge-21.1.jar",
+  "ids": [
+   686836,
+   8855043
+  ],
+  "slug": "tectonic"
+ },
+ "e1740e9387f1514b98cf729f559065f18b1a66b2": {
+  "file": "fxntstorage-1.3.9+mc-1.21.1-neoforge.jar",
+  "ids": [
+   1281770,
+   9696873
+  ],
+  "slug": "create-storage-neo-forge"
+ },
+ "e3dea574c3b3d590444796a42e8f7456280b1063": {
+  "file": "create_pattern_schematics-2.0.10.jar",
+  "ids": [
+   1072349,
+   7155413
+  ],
+  "slug": "create-pattern-schematics"
+ },
+ "e68e82631e9d9c66f6daabdea4a25b8230450511": {
+  "file": "create_ltab-4.1.1.jar",
+  "ids": [
+   1007872,
+   9528944
+  ],
+  "slug": "create-let-the-adventure-begin"
+ },
+ "ed0ff71df9bfe3b66b97c51a2834031084300a65": {
+  "file": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+  "ids": [
+   978125,
+   8038954
+  ],
+  "slug": "create-ultimate-factory"
+ },
+ "f991166f7c82b493481c876e3c83c9fac4159671": {
+  "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+  "ids": [
+   686911,
+   9165518
+  ],
+  "slug": "immediatelyfast"
+ },
+ "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3": {
+  "file": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+  "ids": [
+   676721,
+   9711672
+  ],
+  "slug": "create-aeronautics"
+ },
+ "fddcd847175d82282d6f406c9efa3ff1a95b71de": {
+  "file": "jei-1.21.1-neoforge-19.76.1.484.jar",
+  "ids": [
+   238222,
+   9882346
+  ],
+  "slug": "jei"
+ }
+}

@@ -153,6 +153,27 @@ def build_zip(spec, files, bundled):
     return out
 
 
+def build_full(spec, items):
+    """Self-contained zip: every jar inside overrides/mods, no CurseForge links (manifest.files is empty)."""
+    jars = []
+    for it in items:
+        f = next((f for f in it["version"]["files"] if f["primary"]), it["version"]["files"][0])
+        data = download(f["url"])
+        if hashlib.sha1(data).hexdigest() != f["hashes"]["sha1"]:
+            raise SystemExit(f"{f['filename']}: sha1 differs from Modrinth")
+        jars.append((f"mods/{f['filename']}", data))
+    jars += [(f"mods/{m['file']}", build.fetch_github(m)[1]) for m in spec.get("github", [])]
+    out = ROOT / "dist" / f"{spec['name'].replace(' ', '-').replace(chr(39), '')}-{spec['version']}-full.zip"
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("manifest.json", json.dumps(manifest(spec, []), indent=1))
+        for p in sorted((ROOT / "overrides").rglob("*")):
+            if p.is_file():
+                z.write(p, "overrides/" + p.relative_to(ROOT / "overrides").as_posix())
+        for path, data in jars:
+            z.writestr("overrides/" + path, data)
+    return out, len(jars)
+
+
 def changelog(spec, omitted):
     text = f"Rain's Skyworks {spec['version']}. NeoForge {spec['neoforge']}, Minecraft {spec['minecraft']}, Java 21."
     if omitted:
@@ -176,6 +197,10 @@ def upload(path, spec, omitted):
 
 def main():
     spec, items = build.load()
+    if "--full" in sys.argv:
+        out, n = build_full(spec, items)
+        print(f"{out.name}: {n} jars, {out.stat().st_size // 2**20} MiB")
+        return
     lock = json.loads(LOCK.read_text()) if LOCK.exists() else {}
     files, bundled, missing, omitted = collect(spec, items, lock)
     if missing:

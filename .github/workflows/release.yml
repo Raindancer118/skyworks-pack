@@ -19,6 +19,6 @@ jobs:
           CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
           CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
-      - run: gh release create "$GITHUB_REF_NAME" dist/*.mrpack dist/*-curseforge.zip --title "Rain's Skyworks $GITHUB_REF_NAME" --prerelease --notes "Import the .mrpack in Prism Launcher or the Modrinth App. NeoForge 1.21.1, Java 21."
+      - run: gh release create "$GITHUB_REF_NAME" dist/*.mrpack dist/*-curseforge.zip install.sh install.ps1 --title "Rain's Skyworks $GITHUB_REF_NAME" --prerelease --notes "Import the .mrpack in Prism Launcher or the Modrinth App. NeoForge 1.21.1, Java 21. Or run install.sh / install.ps1 to download all mods into a folder."
         env:
           GH_TOKEN: ${{ github.token }}

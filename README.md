@@ -60,5 +60,6 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/mezzconfig"><img src="cards/mezzconfig.svg" width="100%" alt="MezzConfig: Bibliothek für die Einstellungen von Just Enough Items."></a>
 <a href="https://modrinth.com/mod/kotlin-for-forge"><img src="cards/kotlin-for-forge.svg" width="100%" alt="Kotlin for Forge: Bibliothek für Mods, die in Kotlin geschrieben sind."></a>
 <a href="https://modrinth.com/mod/lithostitched"><img src="cards/lithostitched.svg" width="100%" alt="Lithostitched: Bibliothek für Tectonic und Terralith."></a>
+<a href="https://modrinth.com/mod/glass-remastered"><img src="cards/glass-remastered.svg" width="100%" alt="G.L.A.S.S Remastered: Fenster, durch die ihr andere Orte und Dimensionen seht, etwa das End im Keller."></a>
 
 Wie das Pack gebaut und getestet wird, steht in [BUILD.md](BUILD.md).

@@ -10,7 +10,7 @@
     "energy": ["create-diesel-generators", "create-new-age"],
     "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas"],
     "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "create-structures-arise", "create-jetpack", "sophisticated-backpacks", "sophisticated-backpacks-create-integration"],
-    "building": ["create-deco", "create-framed", "create-pattern-schematics", "glass-remastered"],
+    "building": ["create-deco", "create-framed", "create-pattern-schematics"],
     "quality-of-life": ["jei", "jade", "jade-sable-compat", "inventory-profiles-next", "sprawlcrafting", "simple-voice-chat", "xaeros-minimap", "xaeros-world-map"],
     "world": ["tectonic", "terralith", "farmers-delight", "distanthorizons", "ssrd"],
     "undeclared-libraries": ["dragonlib", "architectury-api"],

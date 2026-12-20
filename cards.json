@@ -52,6 +52,5 @@
   {"id": "libipn", "name": "libIPN", "text": "Bibliothek für Inventory Profiles Next.", "url": "https://modrinth.com/mod/libipn", "icon": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp"},
   {"id": "mezzconfig", "name": "MezzConfig", "text": "Bibliothek für die Einstellungen von Just Enough Items.", "url": "https://modrinth.com/mod/mezzconfig", "icon": "https://cdn.modrinth.com/data/7tEfOcA7/afd8afef2372805ff11f89425284129eebf87a1c_96.webp"},
   {"id": "kotlin-for-forge", "name": "Kotlin for Forge", "text": "Bibliothek für Mods, die in Kotlin geschrieben sind.", "url": "https://modrinth.com/mod/kotlin-for-forge", "icon": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp"},
-  {"id": "lithostitched", "name": "Lithostitched", "text": "Bibliothek für Tectonic und Terralith.", "url": "https://modrinth.com/mod/lithostitched", "icon": "https://cdn.modrinth.com/data/XaDC71GB/bc3425bcb318176adc7da99b6eec48787eed98d3.png"},
-  {"id": "glass-remastered", "name": "G.L.A.S.S Remastered", "text": "Fenster, durch die ihr andere Orte und Dimensionen seht, etwa das End im Keller.", "url": "https://modrinth.com/mod/glass-remastered", "icon": "https://cdn.modrinth.com/data/5TABPEIf/8495703df2f8deb87e494c9f6eeb1650a1cab15b_96.webp"}
+  {"id": "lithostitched", "name": "Lithostitched", "text": "Bibliothek für Tectonic und Terralith.", "url": "https://modrinth.com/mod/lithostitched", "icon": "https://cdn.modrinth.com/data/XaDC71GB/bc3425bcb318176adc7da99b6eec48787eed98d3.png"}
 ]

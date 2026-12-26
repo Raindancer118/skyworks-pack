@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Tag matches pack version
         run: test "$(jq -r .version pack.json)" = "$GITHUB_REF_NAME"
-      - run: python3 tests/test_curseforge.py
+      - run: python3 tests/test_curseforge.py && python3 tests/test_startup.py
       - run: python3 build.py
       - name: CurseForge pack
         run: python3 curseforge.py ${{ vars.CURSEFORGE_PROJECT_ID && '--upload' || '' }}

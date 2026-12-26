@@ -33,6 +33,13 @@ def scan(paths):
     cache.write_text(json.dumps(sorted(clean | set(new))))
 
 
+def merge(mods, more):
+    """FML loads the newest copy when several jars bring the same mod."""
+    for i, v in more.items():
+        if i not in mods or version_key(v) > version_key(mods[i]):
+            mods[i] = v
+
+
 def read_mods(source):
     """Returns ({mod id: version}, dependencies as (owner, dep, side, type, range)), including jar-in-jar mods."""
     mods, deps = {}, []
@@ -50,7 +57,7 @@ def read_mods(source):
         if "META-INF/jarjar/metadata.json" in names:
             for nested in json.loads(z.read("META-INF/jarjar/metadata.json"))["jars"]:
                 m, d = read_mods(io.BytesIO(z.read(nested["path"])))
-                mods = m | mods
+                merge(mods, m)
                 deps += d
     return mods, deps
 
@@ -77,15 +84,23 @@ def in_range(version, spec):
     return False
 
 
-def dependency_problems(jars, side, platform):
+def fml_overrides():
+    """{mod id: ["-dep", "+dep", ...]} from the pack's fml.toml."""
+    path = ROOT / "overrides" / "config" / "fml.toml"
+    return tomllib.loads(path.read_text()).get("dependencyOverrides", {}) if path.exists() else {}
+
+
+def dependency_problems(jars, side, platform, overrides):
     mods, deps = dict(platform), []
     for j in jars:
         m, d = read_mods(j)
-        mods |= m
+        merge(mods, m)
         deps += d
     problems = set()
     for owner, dep, dep_side, kind, spec in deps:
         if dep_side not in ("BOTH", side) or kind not in ("required", "optional", "incompatible"):
+            continue
+        if f"-{dep}" in overrides.get(owner, []):
             continue
         if dep not in mods:
             if kind == "required" and dep not in ("java", "forge"):
@@ -160,7 +175,7 @@ def main():
             files = list(pool.map(load, index["files"]))
         fetch(f"https://maven.neoforged.net/releases/net/neoforged/neoforge/{nf}/neoforge-{nf}-installer.jar", work / "installer.jar")
         scan([p for p, _ in files] + [work / "installer.jar"])
-        gaps = {side: dependency_problems([p for p, e in files if e[side.lower()] != "unsupported"], side, index["dependencies"])
+        gaps = {side: dependency_problems([p for p, e in files if e[side.lower()] != "unsupported"], side, index["dependencies"], fml_overrides())
                 for side in ("CLIENT", "SERVER")}
         print("dependency problems:", gaps)
         shutil.rmtree(work / "client-mods")

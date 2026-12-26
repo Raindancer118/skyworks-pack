@@ -47,6 +47,14 @@
   ],
   "slug": "create-framed"
  },
+ "2499c4fb1c18638206f230d55b7c8335e621ee78": {
+  "file": "Create Encased-1.21.1-1.10.1-fix1.jar",
+  "ids": [
+   829380,
+   9673130
+  ],
+  "slug": "create-encased"
+ },
  "27675ddfcb8cc37e6ea1ab6c15051c7949d94657": {
   "file": "FarmersDelight-1.21.1-1.3.4.jar",
   "ids": [
@@ -54,6 +62,14 @@
    8765184
   ],
   "slug": "farmers-delight"
+ },
+ "28f2fda9682d980398f38d5339a0505ef05a7a0a": {
+  "file": "extra_gauges-2.5.0.jar",
+  "ids": [
+   1263228,
+   10583264
+  ],
+  "slug": "extra-gauges"
  },
  "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f": {
   "file": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
@@ -71,6 +87,14 @@
   ],
   "slug": "ssrd"
  },
+ "34854b74bd9c627b873cb21bb5ec15fbad038db6": {
+  "file": "escalated-1.3.2+mc.1.21.1.jar",
+  "ids": [
+   1260145,
+   8679269
+  ],
+  "slug": "escalated"
+ },
  "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e": {
   "file": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
   "ids": [
@@ -86,6 +110,14 @@
    9782540
   ],
   "slug": "sprawlcrafting"
+ },
+ "39316243af4b4fea410d4688f1a3e2c888ee0723": {
+  "file": "deployer-1.4.0.jar",
+  "ids": [
+   1516421,
+   10582974
+  ],
+  "slug": "deployer"
  },
  "394ceee6751bb4139972337828d6b2fb61272a85": {
   "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
@@ -103,6 +135,14 @@
   ],
   "slug": "simple-voice-chat"
  },
+ "3b4dfaa43d0765b3717be6387cbc9758a269cf21": {
+  "file": "Steam_Rails-1.8.1+neoforge-mc1.21.1.jar",
+  "ids": [
+   688231,
+   10618282
+  ],
+  "slug": "create-steam-n-rails"
+ },
  "4ad5c181c805a548e15892500b07c0c0f88f0734": {
   "file": "create-enchantment-industry-2.4.2.jar",
   "ids": [
@@ -118,6 +158,30 @@
    9067173
   ],
   "slug": "xaeros-minimap"
+ },
+ "5bd3ecef6fc66985e6fdf416706c98fb774ba03d": {
+  "file": "create_power_loader-2.0.5-mc1.21.1.jar",
+  "ids": [
+   936020,
+   8126570
+  ],
+  "slug": "create-power-loader"
+ },
+ "62d5040bc2411dda50b09187d721388255b285a1": {
+  "file": "create_connected-1.3.4-mc1.21.1.jar",
+  "ids": [
+   947914,
+   9868814
+  ],
+  "slug": "create-connected"
+ },
+ "6358da213d0eff982c3431a8d004a3e912f7957a": {
+  "file": "create_tweaked_controllers-1.21.1-1.2.7.jar",
+  "ids": [
+   898849,
+   7958165
+  ],
+  "slug": "create-tweaked-controllers"
  },
  "646dace27624ac08ad8d229fe15f6601a8b7fbb2": {
   "file": "architectury-13.0.12-neoforge.jar",
@@ -143,6 +207,22 @@
   ],
   "slug": "create-dragons-plus"
  },
+ "6a95dd0e71052cc040538d3ee8a4668fbb01ae4f": {
+  "file": "trainutilities-neoforge-3.1.0.jar",
+  "ids": [
+   1028420,
+   8665338
+  ],
+  "slug": "create-trainutilities"
+ },
+ "6f622a8fb81fdcfc0c6e9f692c089eb534f868d4": {
+  "file": "create_simulated_additions-0.2.3-neoforge-1.21.1.jar",
+  "ids": [
+   1541699,
+   8221986
+  ],
+  "slug": "create-simulated-additions"
+ },
  "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604": {
   "file": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
   "ids": [
@@ -150,6 +230,22 @@
    10144400
   ],
   "slug": "entityculling"
+ },
+ "796355e592455c84c4eee8b7cd998734a9500c0d": {
+  "file": "create-central-kitchen-2.6.2b.jar",
+  "ids": [
+   820977,
+   9104646
+  ],
+  "slug": "create-central-kitchen"
+ },
+ "7be6d8b24f3120fa6a2520c32a2e6c8c4254322c": {
+  "file": "trading_floor-3.0.16.jar",
+  "ids": [
+   1102591,
+   7625579
+  ],
+  "slug": "create-trading-floor"
  },
  "849df57070ffa75c2446b9c460d03f6b49fa089e": {
   "file": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
@@ -174,6 +270,22 @@
    8591319
   ],
   "slug": "jade"
+ },
+ "8e7158d3144b1ee97e58092fe006675b0e09f6d8": {
+  "file": "createaddition-1.7.2.jar",
+  "ids": [
+   439890,
+   9029800
+  ],
+  "slug": "createaddition"
+ },
+ "931b325e98245b9efa1606e44d4c797d249fcf63": {
+  "file": "createnuclear-2.0.2-neoforge.jar",
+  "ids": [
+   989797,
+   9750470
+  ],
+  "slug": "createnuclear"
  },
  "93d9eff58b46c6953e907d071e6be4e3ce07be38": {
   "file": "createdeco-2.1.3.jar",
@@ -207,6 +319,22 @@
   ],
   "slug": "lithium"
  },
+ "97223db64a0521016b4e906be02dc919cb60019e": {
+  "file": "create_radar-5.1.3-1.21.1.jar",
+  "ids": [
+   1152836,
+   9785701
+  ],
+  "slug": "create-radars"
+ },
+ "9a76b86ec7470d4bd7332f22d6e50a3693098c10": {
+  "file": "createoreexcavation-1.21-1.6.8.jar",
+  "ids": [
+   649832,
+   7199305
+  ],
+  "slug": "create-ore-excavation"
+ },
  "9ccf250d2fa167a4b12634a0b273510b26e4f2de": {
   "file": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
   "ids": [
@@ -214,6 +342,14 @@
    10304554
   ],
   "slug": "mezzconfig"
+ },
+ "a558777ef4510da2f4d32ca3da6ac7384c9a9940": {
+  "file": "interiors-1.21.1-neoforge-0.6.1.jar",
+  "ids": [
+   906239,
+   7544005
+  ],
+  "slug": "interiors"
  },
  "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5": {
   "file": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
@@ -255,6 +391,14 @@
   ],
   "slug": "libipn"
  },
+ "bddb8bcbfe49231e196d1d40c8178aaf4dbebae5": {
+  "file": "create_simulated_thrusters-1.21.1-NeoForge-1.0.1.jar",
+  "ids": [
+   1546743,
+   8110370
+  ],
+  "slug": "create-simulated-thrusters"
+ },
  "beb78d81a4d5768780c8566fa869ced5dbe08263": {
   "file": "sablejade-1.3.0.jar",
   "ids": [
@@ -279,6 +423,22 @@
   ],
   "slug": "slice-and-dice"
  },
+ "c061215a48f76d909675894aab165f1261267ab2": {
+  "file": "createliquidfuel-3.0.0-1.21.1.jar",
+  "ids": [
+   840734,
+   8812977
+  ],
+  "slug": "create-liquid-fuel"
+ },
+ "c209e451ae6830dc2cc83c3b3cc9cb0490778998": {
+  "file": "cbc_at_Neoforge_1.21.1_0.1.4c.jar",
+  "ids": [
+   1180196,
+   8025674
+  ],
+  "slug": "create-big-cannons-advanced-technologies"
+ },
  "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb": {
   "file": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
   "ids": [
@@ -286,6 +446,22 @@
    10219337
   ],
   "slug": "sophisticated-backpacks"
+ },
+ "c62fb925810ab0b59488d0c43d35fc7301ffc51e": {
+  "file": "create_hypertube-0.6.1-NEOFORGE.jar",
+  "ids": [
+   1281336,
+   9702624
+  ],
+  "slug": "hypertube"
+ },
+ "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d": {
+  "file": "createbigcannons-5.11.7+mc.1.21.1.jar",
+  "ids": [
+   646668,
+   8303106
+  ],
+  "slug": "create-big-cannons"
  },
  "c9b0802126a463af3670143c2fd8d0cfef58d1ae": {
   "file": "create_ironworks-4.0.3-neoforge-1.21.1.jar",
@@ -311,6 +487,14 @@
   ],
   "slug": "create-jetpack"
  },
+ "ccf03590bd01405b30a5098f5b84e4f480f6f6c3": {
+  "file": "createfood-neoforge-1.21.1-3.2.0.jar",
+  "ids": [
+   959439,
+   9978409
+  ],
+  "slug": "create-food"
+ },
  "cf46f7e8c1511f170abcdbee739944f0540549bf": {
   "file": "sable-neoforge-1.21.1-2.0.6.jar",
   "ids": [
@@ -335,6 +519,14 @@
   ],
   "slug": "tectonic"
  },
+ "dc7a83667104c1307e40de01468f0deb6702b400": {
+  "file": "ballastmod-0.1.1.jar",
+  "ids": [
+   1532013,
+   8870309
+  ],
+  "slug": "create-ballast"
+ },
  "e1740e9387f1514b98cf729f559065f18b1a66b2": {
   "file": "fxntstorage-1.3.9+mc-1.21.1-neoforge.jar",
   "ids": [
@@ -358,6 +550,14 @@
    9528944
   ],
   "slug": "create-let-the-adventure-begin"
+ },
+ "ec2e4996f8bee8714173e603e379fef8a6901765": {
+  "file": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+  "ids": [
+   1279407,
+   7587771
+  ],
+  "slug": "rpl"
  },
  "ed0ff71df9bfe3b66b97c51a2834031084300a65": {
   "file": "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
@@ -390,5 +590,13 @@
    9882346
   ],
   "slug": "jei"
+ },
+ "ff5f0411a3d82e15d69b65617128f6d54e818e1b": {
+  "file": "Design-n-Decor-1.21.1-2.2b.jar",
+  "ids": [
+   923238,
+   8156977
+  ],
+  "slug": "create-design-n-decor"
  }
 }

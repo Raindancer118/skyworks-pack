@@ -60,5 +60,31 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/mezzconfig"><img src="cards/mezzconfig.svg" width="100%" alt="MezzConfig: Bibliothek für die Einstellungen von Just Enough Items."></a>
 <a href="https://modrinth.com/mod/kotlin-for-forge"><img src="cards/kotlin-for-forge.svg" width="100%" alt="Kotlin for Forge: Bibliothek für Mods, die in Kotlin geschrieben sind."></a>
 <a href="https://modrinth.com/mod/lithostitched"><img src="cards/lithostitched.svg" width="100%" alt="Lithostitched: Bibliothek für Tectonic und Terralith."></a>
+<a href="https://modrinth.com/mod/create-big-cannons"><img src="cards/create-big-cannons.svg" width="100%" alt="Create Big Cannons: Große Kanonen zum Selberbauen, auch für eure Luftschiffe."></a>
+<a href="https://modrinth.com/mod/create-connected"><img src="cards/create-connected.svg" width="100%" alt="Create: Connected: Praktische Blöcke, die Create fehlen, zum Beispiel weitere Getriebe und Kupplungen."></a>
+<a href="https://modrinth.com/mod/create-design-n-decor"><img src="cards/create-design-n-decor.svg" width="100%" alt="Create: Design n&#x27; Decor: Industrie-Deko für eure Fabriken."></a>
+<a href="https://modrinth.com/mod/create-ore-excavation"><img src="cards/create-ore-excavation.svg" width="100%" alt="Create Ore Excavation: Bohranlagen, die mit Drehkraft Erzadern abbauen."></a>
+<a href="https://modrinth.com/mod/create-power-loader"><img src="cards/create-power-loader.svg" width="100%" alt="Create: Power Loader: Chunk-Lader, damit Fabriken weiterlaufen, wenn niemand in der Nähe ist."></a>
+<a href="https://modrinth.com/mod/create-radars"><img src="cards/create-radars.svg" width="100%" alt="Create: Radars: Radaranlagen, die Ziele finden und Kanonen automatisch ausrichten."></a>
+<a href="https://modrinth.com/mod/create-steam-n-rails"><img src="cards/create-steam-n-rails.svg" width="100%" alt="Create: Steam &#x27;n&#x27; Rails: Viel mehr für Züge: neue Gleise, Signale und Bauteile."></a>
+<a href="https://modrinth.com/mod/create-tweaked-controllers"><img src="cards/create-tweaked-controllers.svg" width="100%" alt="Create: Tweaked Controllers: Fahrzeuge und Maschinen mit Controller oder Fernsteuerung lenken."></a>
+<a href="https://modrinth.com/mod/escalated"><img src="cards/escalated.svg" width="100%" alt="Create: Escalated: Rolltreppen und Laufbänder, angetrieben mit Drehkraft."></a>
+<a href="https://modrinth.com/mod/hypertube"><img src="cards/hypertube.svg" width="100%" alt="Create: Hypertubes: Röhren, die euch in hohem Tempo durch die Welt schießen."></a>
+<a href="https://modrinth.com/mod/interiors"><img src="cards/interiors.svg" width="100%" alt="Create: Interiors: Stühle und Möbel, zum Beispiel für die Kabine im Luftschiff."></a>
+<a href="https://modrinth.com/mod/rpl"><img src="cards/rpl.svg" width="100%" alt="Ritchie&#x27;s Projectile Library: Bibliothek für die Kanonen."></a>
+<a href="https://modrinth.com/mod/create-ballast"><img src="cards/create-ballast.svg" width="100%" alt="Create: Ballast: Gewichtsschichten, um Luftschiffe auszubalancieren."></a>
+<a href="https://modrinth.com/mod/create-big-cannons-advanced-technologies"><img src="cards/create-big-cannons-advanced-technologies.svg" width="100%" alt="Create Big Cannons: Advanced Technologies: Noch mehr Kanonen und Mechaniken für Big Cannons."></a>
+<a href="https://modrinth.com/mod/create-central-kitchen"><img src="cards/create-central-kitchen.svg" width="100%" alt="Create: Central Kitchen: Automatisiert auch Essen aus anderen Mods mit Create."></a>
+<a href="https://modrinth.com/mod/create-encased"><img src="cards/create-encased.svg" width="100%" alt="Create Encased: Verkleidet Wellen, Zahnräder und Rohre mit jedem Casing."></a>
+<a href="https://modrinth.com/mod/create-food"><img src="cards/create-food.svg" width="100%" alt="Create: Food: Viel neues Essen zum Herstellen."></a>
+<a href="https://modrinth.com/mod/create-liquid-fuel"><img src="cards/create-liquid-fuel.svg" width="100%" alt="Create: Liquid Fuel: Versorgt Lohenbrenner per Rohr mit flüssigem Brennstoff."></a>
+<a href="https://modrinth.com/mod/create-simulated-additions"><img src="cards/create-simulated-additions.svg" width="100%" alt="Create Simulated Additions: Kleine Ergänzungen für eure Aeronautics-Fahrzeuge."></a>
+<a href="https://modrinth.com/mod/create-simulated-thrusters"><img src="cards/create-simulated-thrusters.svg" width="100%" alt="Create: Simulated Thrusters: Schubdüsen für Fluggeräte, die ohne bewegliche Teile auskommen."></a>
+<a href="https://modrinth.com/mod/create-trading-floor"><img src="cards/create-trading-floor.svg" width="100%" alt="Create: Trading floor: Handelt automatisch mit Dorfbewohnern."></a>
+<a href="https://modrinth.com/mod/create-trainutilities"><img src="cards/create-trainutilities.svg" width="100%" alt="Create Train Doors (Create Train Utilities): Schiebetüren mit Sound und Bahnsteigblöcke für eure Bahnhöfe."></a>
+<a href="https://modrinth.com/mod/createaddition"><img src="cards/createaddition.svg" width="100%" alt="Create Crafts &amp; Additions: Elektromotoren und Generatoren, die Drehkraft und Strom verbinden."></a>
+<a href="https://modrinth.com/mod/createnuclear"><img src="cards/createnuclear.svg" width="100%" alt="Create Nuclear: Atomreaktoren, samt den Gefahren durch Strahlung."></a>
+<a href="https://modrinth.com/mod/deployer"><img src="cards/deployer.svg" width="100%" alt="Create: Deployer API: Bibliothek für Extra Gauges."></a>
+<a href="https://modrinth.com/mod/extra-gauges"><img src="cards/extra-gauges.svg" width="100%" alt="Create: Extra Gauges: Neue Anzeigen, mit denen ihr komplexe Fabriklogik steuert."></a>
 
 Wie das Pack gebaut und getestet wird, steht in [BUILD.md](BUILD.md).

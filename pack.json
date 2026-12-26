@@ -1,16 +1,16 @@
 {
   "name": "Rain's Skyworks",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "summary": "Create factories and airships for a small group. NeoForge 1.21.1.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": {
     "core": ["create", "sable", "create-aeronautics"],
-    "factory": ["create-ironworks", "create-ultimate-factory", "create-enchantment-industry", "slice-and-dice"],
-    "energy": ["create-diesel-generators", "create-new-age"],
-    "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas"],
-    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "create-structures-arise", "create-jetpack", "sophisticated-backpacks", "sophisticated-backpacks-create-integration"],
-    "building": ["create-deco", "create-framed", "create-pattern-schematics"],
+    "factory": ["create-ironworks", "create-ultimate-factory", "create-enchantment-industry", "slice-and-dice", "create-connected", "create-ore-excavation", "create-power-loader", "create-trading-floor", "extra-gauges", "create-liquid-fuel", "create-central-kitchen", "create-food"],
+    "energy": ["create-diesel-generators", "create-new-age", "createnuclear", "createaddition"],
+    "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas", "create-big-cannons", "create-radars", "create-tweaked-controllers", "create-simulated-thrusters", "create-simulated-additions", "create-ballast", "create-big-cannons-advanced-technologies"],
+    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "create-structures-arise", "create-jetpack", "sophisticated-backpacks", "sophisticated-backpacks-create-integration", "create-steam-n-rails", "hypertube", "escalated", "create-trainutilities"],
+    "building": ["create-deco", "create-framed", "create-pattern-schematics", "create-design-n-decor", "interiors", "create-encased"],
     "quality-of-life": ["jei", "jade", "jade-sable-compat", "inventory-profiles-next", "sprawlcrafting", "simple-voice-chat", "xaeros-minimap", "xaeros-world-map"],
     "world": ["tectonic", "terralith", "farmers-delight", "distanthorizons", "ssrd"],
     "undeclared-libraries": ["dragonlib", "architectury-api"],
@@ -25,7 +25,7 @@
   "pins": {"sodium": "uMOpc5uV"},
   "exclude": ["iris-flw-compat", "iris"],
   "curseforge": {
-    "projects": {"sophisticated-backpacks": 422301, "sophisticated-core": 618298},
+    "projects": {"sophisticated-backpacks": 422301, "sophisticated-core": 618298, "create-liquid-fuel": 840734},
     "omit": ["create-aeroworks", "sophisticated-backpacks-create-integration"]
   }
 }

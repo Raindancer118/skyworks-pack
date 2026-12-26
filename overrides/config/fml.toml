@@ -1,1 +1,1 @@
-dependencyOverrides = {create_enchantment_industry = ["+create"]}
+dependencyOverrides = {create_enchantment_industry = ["+create"], ballastmod = ["-neoforge"]}

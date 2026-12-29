@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Lets a client with the mods of the .noriskpack join a throwaway server. No window, no GPU, no sound. Needs uvx, Xvfb and ImageMagick."""
+"""Lets a client with the mods of the .noriskpack join a throwaway server. No window, no GPU, no sound.
+Usage: client.py [other.noriskpack]     Needs uvx, Xvfb and ImageMagick."""
 import json, os, re, shutil, subprocess, sys, tempfile, time, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -41,7 +42,7 @@ def main():
     server, client, running = work / "server", work / "client", []
     try:
         client.mkdir(); (server / "mods").mkdir(parents=True)
-        profile = unpack_client(newest("noriskpack"), client)
+        profile = unpack_client(sys.argv[1] if len(sys.argv) > 1 else newest("noriskpack"), client)
         nf = profile["loader_version"]
         for f in build.read_mrpack(newest("mrpack"))["files"]:
             if f["env"]["server"] != "unsupported":

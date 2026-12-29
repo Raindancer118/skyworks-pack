@@ -1,7 +1,8 @@
 # Building the pack
 
-- `pack.json` is the mod list. `python3 build.py` resolves it on Modrinth (pins in `pack.lock.json`, `--update` re-resolves) and writes `dist/*.mrpack`.
+- `pack.json` is the mod list. `python3 build.py` resolves it on Modrinth (pins in `pack.lock.json`, `--update` re-resolves) and writes `dist/*.mrpack` and `dist/*.noriskpack`.
 - `python3 tests/startup.py` checks hashes, viruses and dependency problems, then boots a throwaway server. Set `HEAP` to change its memory limit.
+- `python3 tests/client.py` lets a client with the mods of the `.noriskpack` join a throwaway server, without a window.
 - `undeclared-libraries`: Railways Navigator needs DragonLib, DragonLib needs Architectury. Neither says so on Modrinth.
 - `pins`: newer Sodium releases reject the Veil version bundled with Sable.
 - `github`: mods that are not on Modrinth, checked against their sha256. SlimeKnights has no Tinkers' Construct for 1.21.1, so the pack uses the unofficial port Neo Tinkers' with the Neo Mantle version its release notes name.
@@ -15,3 +16,6 @@
 - `python3 curseforge.py` builds `dist/*-curseforge.zip` (manifest.json with CurseForge ids). Mods are matched by file fingerprint (the CurseForge search endpoint is closed to our key), results are cached in `curseforge.lock.json` by sha1, so only new mods need `CURSEFORGE_API_KEY`. `--upload` publishes it (needs `CURSEFORGE_TOKEN` and `CURSEFORGE_PROJECT_ID`); the tag workflow does that. CurseForge project id 1886961 (author page: https://authors.curseforge.com/#/projects/1886961).
 - `curseforge.omit` in `pack.json`: mods that are not on CurseForge and may not be bundled (Aeroworks: resources All Rights Reserved; Sophisticated Backpacks Create Integration: All Rights Reserved, its CurseForge id could not be found). `bundle: true` on a `github` entry puts the jar into the zip's overrides (MIT or our own code only). `curseforge.projects` pins project ids where the CurseForge file has the same name but other bytes than Modrinth's.
 - `install.sh` / `install.ps1` read the release's `.mrpack`, download every mod from its original source, check sha512 and copy the configs. The sh version is tested, the PowerShell one is not.
+- `curseforge-only` in `pack.json`: mods that are only on CurseForge and may not be mirrored (Let it Walk!: All Rights Reserved). An .mrpack may not link there, so they sit in `curseforge-only.json` inside it, which only `install.sh`/`install.ps1` and the tests read. The CurseForge zip and the `.noriskpack` link them normally.
+- `.noriskpack` is a NoRisk launcher profile (`profile.json` plus overrides). It links every mod to Modrinth or CurseForge with its sha1; jars marked `bundle` are inside. A new mod from the `mods` release needs a `curseforge.py` run first, because its CurseForge id comes from `curseforge.lock.json`.
+- CBC: Firepower Components comes from the `mods` release: Create: Radars 5.1 refuses 0.4.4 and older, and Modrinth has nothing newer. CC: Tweaked is missing in the CurseForge zip, its CurseForge page stops at 1.113.1.

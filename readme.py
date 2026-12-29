@@ -32,7 +32,7 @@ INTRO = """# Rain's Skyworks
 
 Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Minecraft 1.21.1 (NeoForge).
 
-[Neueste Version herunterladen](https://github.com/Raindancer118/skyworks-pack/releases) und die `.mrpack`-Datei im Launcher importieren, zum Beispiel in Prism, der Modrinth App oder dem NoRisk Client.
+[Neueste Version herunterladen](https://github.com/Raindancer118/skyworks-pack/releases) und importieren: die `.noriskpack`-Datei im NoRisk Client (enthält alles), die `.mrpack`-Datei in Prism oder der Modrinth App. Bei der `.mrpack` fehlt [Let it Walk!](https://www.curseforge.com/minecraft/mc-mods/let-it-walk), das gibt es nur auf CurseForge. Ohne den Mod kommt ihr nicht auf den Server, also legt `let_it_walk-1.0.0.jar` in den Mods-Ordner.
 
 ## Mods
 
@@ -51,7 +51,7 @@ def icon(url):
 def main():
     mods = json.loads((ROOT / "cards.json").read_text())
     pack = json.loads((ROOT / "pack.json").read_text())
-    expected = set(json.loads((ROOT / "pack.lock.json").read_text())) | {g.get("id", g["repo"].split("/")[1]) for g in pack["github"]}
+    expected = set(json.loads((ROOT / "pack.lock.json").read_text())) | {g.get("id", g["repo"].split("/")[1]) for g in pack["github"]} | {m["id"] for m in pack.get("curseforge-only", [])}
     if diff := expected ^ {m["id"] for m in mods}:
         raise SystemExit(f"cards.json does not match the pack: {sorted(diff)}")
 

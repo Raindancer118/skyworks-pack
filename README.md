@@ -2,7 +2,7 @@
 
 Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Minecraft 1.21.1 (NeoForge).
 
-[Neueste Version herunterladen](https://github.com/Raindancer118/skyworks-pack/releases) und die `.mrpack`-Datei im Launcher importieren, zum Beispiel in Prism, der Modrinth App oder dem NoRisk Client.
+[Neueste Version herunterladen](https://github.com/Raindancer118/skyworks-pack/releases) und importieren: die `.noriskpack`-Datei im NoRisk Client (enthält alles), die `.mrpack`-Datei in Prism oder der Modrinth App. Bei der `.mrpack` fehlt [Let it Walk!](https://www.curseforge.com/minecraft/mc-mods/let-it-walk), das gibt es nur auf CurseForge. Ohne den Mod kommt ihr nicht auf den Server, also legt `let_it_walk-1.0.0.jar` in den Mods-Ordner.
 
 ## Mods
 
@@ -86,5 +86,24 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/createnuclear"><img src="cards/createnuclear.svg" width="100%" alt="Create Nuclear: Atomreaktoren, samt den Gefahren durch Strahlung."></a>
 <a href="https://modrinth.com/mod/deployer"><img src="cards/deployer.svg" width="100%" alt="Create: Deployer API: Bibliothek für Extra Gauges."></a>
 <a href="https://modrinth.com/mod/extra-gauges"><img src="cards/extra-gauges.svg" width="100%" alt="Create: Extra Gauges: Neue Anzeigen, mit denen ihr komplexe Fabriklogik steuert."></a>
+<a href="https://modrinth.com/mod/tfmg-community-edition"><img src="cards/tfmg-community-edition.svg" width="100%" alt="Create: The Factory Must Grow (Community Edition): Schwerindustrie für Create: Stahl, Erdöl, Motoren und Strom."></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/let-it-walk"><img src="cards/let-it-walk.svg" width="100%" alt="Let it Walk!: Laufende Maschinen mit eigenen Beinen, vom Mech bis zur wandernden Basis."></a>
+<a href="https://modrinth.com/mod/aeronautics-winds-and-weather"><img src="cards/aeronautics-winds-and-weather.svg" width="100%" alt="Create: Atmospherics: Wind, Wellen, Wetter und Jahreszeiten, dazu Segel zum Selberschneiden."></a>
+<a href="https://modrinth.com/mod/create-flight-control"><img src="cards/create-flight-control.svg" width="100%" alt="Create: Flight Control: Ein Flugcomputer, der den Schub verteilt und Fluggeräte stabil hält."></a>
+<a href="https://modrinth.com/mod/sable-floaters"><img src="cards/sable-floaters.svg" width="100%" alt="Sable: Floaters: Schwimmkörper, die Schiffe über Wasser halten."></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-variable-weight-block"><img src="cards/create-aeronautics-variable-weight-block.svg" width="100%" alt="Create Aeronautics: Variable Weight Block: Ein Block, dessen Gewicht ihr frei einstellt."></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/cbc-firepower-components"><img src="cards/cbc-firepower-components.svg" width="100%" alt="CBC: Firepower Components: Kompakte Lafetten und automatischer Munitionsnachschub für Big Cannons."></a>
+<a href="https://modrinth.com/mod/cc-tweaked"><img src="cards/cc-tweaked.svg" width="100%" alt="CC: Tweaked: ComputerCraft: programmierbare Computer und Roboter."></a>
+<a href="https://modrinth.com/mod/create-ender-transmission"><img src="cards/create-ender-transmission.svg" width="100%" alt="Create: Ender Transmission: Überträgt Drehkraft, Items und Flüssigkeiten drahtlos."></a>
+<a href="https://modrinth.com/mod/create-dreams-and-desires"><img src="cards/create-dreams-and-desires.svg" width="100%" alt="Create: Dreams &amp; Desires: Eine bunte Sammlung weiterer Maschinen und Blöcke für Create."></a>
+<a href="https://modrinth.com/mod/create-bits-n-bobs"><img src="cards/create-bits-n-bobs.svg" width="100%" alt="Create: Bits &#x27;n&#x27; Bobs: Kleine mechanische und dekorative Bauteile."></a>
+<a href="https://modrinth.com/mod/gears-n-kinetics"><img src="cards/gears-n-kinetics.svg" width="100%" alt="Create: Gears n&#x27; Kinetics: Weitere Zahnräder und Getriebeteile."></a>
+<a href="https://modrinth.com/mod/create-cobblestone"><img src="cards/create-cobblestone.svg" width="100%" alt="Create Cobblestone: Ein Block, der mit Drehkraft Bruchstein erzeugt und dabei die FPS schont."></a>
+<a href="https://modrinth.com/mod/copycats"><img src="cards/copycats.svg" width="100%" alt="Create: Copycats+: Blöcke in vielen Formen, die jedes Material nachahmen."></a>
+<a href="https://modrinth.com/mod/create-smoke-stacks"><img src="cards/create-smoke-stacks.svg" width="100%" alt="Create: Smoke Stacks - Lite: Rauch über laufenden Dampfkesseln."></a>
+<a href="https://modrinth.com/mod/dashpanels"><img src="cards/dashpanels.svg" width="100%" alt="Dashpanels: Schalttafeln für Redstone, gebraucht von Let it Walk!."></a>
+<a href="https://modrinth.com/mod/geckolib"><img src="cards/geckolib.svg" width="100%" alt="Geckolib: Bibliothek für die Animationen in Flight Control."></a>
+<a href="https://modrinth.com/mod/azimuth-api"><img src="cards/azimuth-api.svg" width="100%" alt="Azimuth API: Bibliothek für Bits &#x27;n&#x27; Bobs."></a>
+<a href="https://modrinth.com/mod/strut-your-stuff"><img src="cards/strut-your-stuff.svg" width="100%" alt="Strut Your Stuff: Bibliothek für Bits &#x27;n&#x27; Bobs."></a>
 
 Wie das Pack gebaut und getestet wird, steht in [BUILD.md](BUILD.md).

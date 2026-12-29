@@ -1,4 +1,20 @@
 {
+ "020a921b43794bb2172d48a5e6ec4a4f56a681b9": {
+  "file": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
+  "ids": [
+   968398,
+   9504789
+  ],
+  "slug": "copycats"
+ },
+ "05869fc36732f40c1a23770208b0b7cb649373a6": {
+  "file": "tfmg-1.21.1-1.3.3a-community.jar",
+  "ids": [
+   1653026,
+   9482161
+  ],
+  "slug": "tfmg-community-edition"
+ },
  "05d47e5f723456ebe2058f39dd6baab1f9516f87": {
   "file": "Create-Structures-Arise-1.21.1-NeoForge-176.49.49.jar",
   "ids": [
@@ -22,6 +38,22 @@
    9949658
   ],
   "slug": "create-propulsion-simulated"
+ },
+ "131663d29e0dd944e03299b35bda18aefacd1932": {
+  "file": "struts-1.3.1.jar",
+  "ids": [
+   1486746,
+   8812965
+  ],
+  "slug": "strut-your-stuff"
+ },
+ "15cc60c8864ac8b5329723a55a97a548980611de": {
+  "file": "GnKinetics-1.21.1-1.0m.jar",
+  "ids": [
+   1166576,
+   7449378
+  ],
+  "slug": "gears-n-kinetics"
  },
  "1757289be21ed18db5b0d90703fa3db1b2de5693": {
   "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
@@ -79,6 +111,14 @@
   ],
   "slug": "xaeros-world-map"
  },
+ "2d8b1f07b0ef3f24610324ec3e594edf356b8f36": {
+  "file": "dashpanels-2.1+neoforge1.21.1.jar",
+  "ids": [
+   1585610,
+   8592505
+  ],
+  "slug": "dashpanels"
+ },
  "328f31441b8f439681a9e58bc3a9e9a8735a8ed0": {
   "file": "SSRD-2.1.1-beta-1.21.1.jar",
   "ids": [
@@ -127,6 +167,14 @@
   ],
   "slug": "modernfix"
  },
+ "3ac14a9a2318e27c929d97bd7806eb3f1371fdfb": {
+  "file": "sablefloaters-1.0.1.jar",
+  "ids": [
+   1575208,
+   8989625
+  ],
+  "slug": "sable-floaters"
+ },
  "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0": {
   "file": "voicechat-neoforge-1.21.1-2.6.22.jar",
   "ids": [
@@ -151,6 +199,14 @@
   ],
   "slug": "create-enchantment-industry"
  },
+ "50119ba6849f2b165ab692ab312dbe4867444ac0": {
+  "file": "bits_n_bobs-2.3.5.jar",
+  "ids": [
+   1398383,
+   8886545
+  ],
+  "slug": "create-bits-n-bobs"
+ },
  "551e8e2aa3498b506cc949a74606cdc0380e5e00": {
   "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
   "ids": [
@@ -158,6 +214,22 @@
    9067173
   ],
   "slug": "xaeros-minimap"
+ },
+ "56a92ca535021e7ebcc55c51617500d708416ca0": {
+  "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+  "ids": [
+   388172,
+   9939003
+  ],
+  "slug": "geckolib"
+ },
+ "5aadfd592bd61df5760b4834dd84f337b4593347": {
+  "file": "CreateAeronauticsVariableWeightBlock-1.21.1-1.0.0.jar",
+  "ids": [
+   1537699,
+   8060336
+  ],
+  "slug": "create-aeronautics-variable-weight-block"
  },
  "5bd3ecef6fc66985e6fdf416706c98fb774ba03d": {
   "file": "create_power_loader-2.0.5-mc1.21.1.jar",
@@ -231,6 +303,22 @@
   ],
   "slug": "entityculling"
  },
+ "72635119b4bcc49b050c50d6cbb1abb02bb3982a": {
+  "file": "DnDesires-1.21.1-2.3a-BETA.jar",
+  "ids": [
+   864781,
+   8037481
+  ],
+  "slug": "create-dreams-and-desires"
+ },
+ "78f4c2050b84c2a9f71ddfde87fd328a1d94e6d2": {
+  "file": "createsmokestacks-1.2.0.jar",
+  "ids": [
+   1631290,
+   8537947
+  ],
+  "slug": "create-smoke-stacks"
+ },
  "796355e592455c84c4eee8b7cd998734a9500c0d": {
   "file": "create-central-kitchen-2.6.2b.jar",
   "ids": [
@@ -278,6 +366,14 @@
    9029800
   ],
   "slug": "createaddition"
+ },
+ "911e255bd09a6bcb2ca85ea172d1812e0f4665f1": {
+  "file": "azimuth-1.4.10.jar",
+  "ids": [
+   1466331,
+   9058513
+  ],
+  "slug": "azimuth-api"
  },
  "931b325e98245b9efa1606e44d4c797d249fcf63": {
   "file": "createnuclear-2.0.2-neoforge.jar",
@@ -343,6 +439,14 @@
   ],
   "slug": "mezzconfig"
  },
+ "a1c1acf3cc343655e8887472655ffbe8b68dc0a8": {
+  "file": "cbc_firepower_components-neoforge-1.21.1-0.4.5-beta.9.inventory.12-mc.1.21.1-neoforge.jar",
+  "ids": [
+   1548138,
+   9709227
+  ],
+  "slug": "cbc-firepower-components"
+ },
  "a558777ef4510da2f4d32ca3da6ac7384c9a9940": {
   "file": "interiors-1.21.1-neoforge-0.6.1.jar",
   "ids": [
@@ -382,6 +486,14 @@
    9641139
   ],
   "slug": "kotlin-for-forge"
+ },
+ "b8c4bb988a38a733258ff7c882c873f07df4aaa1": {
+  "file": "createcobblestone-1.5.1+neoforge-1.21.1-160.jar",
+  "ids": [
+   1023532,
+   9323646
+  ],
+  "slug": "create-cobblestone"
  },
  "baab9e8cae3d2b77b5e172b5694e465ee9f30d4a": {
   "file": "libIPN-neoforge-1.21.1-6.6.3.jar",
@@ -503,6 +615,14 @@
   ],
   "slug": "sable"
  },
+ "d3a49526cb551ac7c629c66fad9d8f76c905c4b5": {
+  "file": "create_atmospherics-2.1.1.jar",
+  "ids": [
+   1612709,
+   10607574
+  ],
+  "slug": "aeronautics-winds-and-weather"
+ },
  "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224": {
   "file": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
   "ids": [
@@ -526,6 +646,14 @@
    8870309
   ],
   "slug": "create-ballast"
+ },
+ "df3c2a801aa4952fc7ebcb449af5f99104b4105a": {
+  "file": "create_flight_control-neoforge-0.9.1.jar",
+  "ids": [
+   1605193,
+   10431749
+  ],
+  "slug": "create-flight-control"
  },
  "e1740e9387f1514b98cf729f559065f18b1a66b2": {
   "file": "fxntstorage-1.3.9+mc-1.21.1-neoforge.jar",
@@ -574,6 +702,14 @@
    9165518
   ],
   "slug": "immediatelyfast"
+ },
+ "fbf165d068a3a9c6d24f1bcf68fb1af380ee2603": {
+  "file": "createendertransmission-2.1.1-1.21.1.jar",
+  "ids": [
+   737302,
+   7232820
+  ],
+  "slug": "create-ender-transmission"
  },
  "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3": {
   "file": "create-aeronautics-bundled-1.21.1-1.3.3.jar",

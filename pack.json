@@ -1,31 +1,36 @@
 {
   "name": "Rain's Skyworks",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "summary": "Create factories and airships for a small group. NeoForge 1.21.1.",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "mods": {
     "core": ["create", "sable", "create-aeronautics"],
-    "factory": ["create-ironworks", "create-ultimate-factory", "create-enchantment-industry", "slice-and-dice", "create-connected", "create-ore-excavation", "create-power-loader", "create-trading-floor", "extra-gauges", "create-liquid-fuel", "create-central-kitchen", "create-food"],
+    "factory": ["create-ironworks", "create-ultimate-factory", "create-enchantment-industry", "slice-and-dice", "create-connected", "create-ore-excavation", "create-power-loader", "create-trading-floor", "extra-gauges", "create-liquid-fuel", "create-central-kitchen", "create-food", "tfmg-community-edition", "create-dreams-and-desires", "create-cobblestone", "gears-n-kinetics", "create-bits-n-bobs"],
     "energy": ["create-diesel-generators", "create-new-age", "createnuclear", "createaddition"],
-    "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas", "create-big-cannons", "create-radars", "create-tweaked-controllers", "create-simulated-thrusters", "create-simulated-additions", "create-ballast", "create-big-cannons-advanced-technologies"],
-    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "create-structures-arise", "create-jetpack", "sophisticated-backpacks", "sophisticated-backpacks-create-integration", "create-steam-n-rails", "hypertube", "escalated", "create-trainutilities"],
-    "building": ["create-deco", "create-framed", "create-pattern-schematics", "create-design-n-decor", "interiors", "create-encased"],
+    "ships": ["create-propulsion-simulated", "create-aeroworks", "create-deep-seas", "create-big-cannons", "create-radars", "create-tweaked-controllers", "create-simulated-thrusters", "create-simulated-additions", "create-ballast", "create-big-cannons-advanced-technologies", "sable-floaters", "create-flight-control", "aeronautics-winds-and-weather"],
+    "logistics": ["create-railways-navigator", "create-storage-neo-forge", "create-let-the-adventure-begin", "create-structures-arise", "create-jetpack", "sophisticated-backpacks", "sophisticated-backpacks-create-integration", "create-steam-n-rails", "hypertube", "escalated", "create-trainutilities", "create-ender-transmission", "cc-tweaked"],
+    "building": ["create-deco", "create-framed", "create-pattern-schematics", "create-design-n-decor", "interiors", "create-encased", "copycats", "create-smoke-stacks"],
     "quality-of-life": ["jei", "jade", "jade-sable-compat", "inventory-profiles-next", "sprawlcrafting", "simple-voice-chat", "xaeros-minimap", "xaeros-world-map"],
     "world": ["tectonic", "terralith", "farmers-delight", "distanthorizons", "ssrd"],
-    "undeclared-libraries": ["dragonlib", "architectury-api"],
+    "undeclared-libraries": ["dragonlib", "architectury-api", "geckolib", "dashpanels"],
     "performance": ["sodium", "immediatelyfast", "modernfix", "ferrite-core", "lithium", "entityculling", "dynamic-fps"]
   },
   "github": [
     {"bundle": true, "repo": "vancevoj/neotinkers", "tag": "v40", "file": "NeoTinkers-1.21.1-3.12.1-v40.jar", "sha256": "1cf9a3f12125eb81a5db9e74d2d06e4ef51894be4cbdb3716607e76bcbf84bf4"},
     {"bundle": true, "repo": "vancevoj/neomantle", "tag": "v29", "file": "NeoMantle-1.21.1-1.21.0-v29.jar", "sha256": "19f684779521d448bc65682de9b21bd05fa309be59885c387a6756522228a551"},
     {"id": "aeroportals", "repo": "Raindancer118/skyworks-pack", "tag": "mods", "file": "aeroportals-1.21.1-1.4.1.jar", "sha256": "2e34f8d3a0ed7a3f88f05d91c82aef594fef86aaecf8c0d3969d5f226e1ade0d"},
-    {"id": "norisk-fix", "bundle": true, "repo": "Raindancer118/skyworks-pack", "tag": "mods", "file": "norisk-fix-0.1.0.jar", "sha256": "40c861b10fb508b83ba01e4a7e730c1d3cbdc8ff655e3421ebb48e9c06845388", "server": "unsupported"}
+    {"id": "norisk-fix", "bundle": true, "repo": "Raindancer118/skyworks-pack", "tag": "mods", "file": "norisk-fix-0.1.0.jar", "sha256": "40c861b10fb508b83ba01e4a7e730c1d3cbdc8ff655e3421ebb48e9c06845388", "server": "unsupported"},
+    {"id": "cbc-firepower-components", "repo": "Raindancer118/skyworks-pack", "tag": "mods", "file": "cbc_firepower_components-neoforge-1.21.1-0.4.5-beta.9.inventory.12-mc.1.21.1-neoforge.jar", "sha256": "4aec1a1c197120d52790726d3ef0ff46b6408c479af47d9ad731a8ceabcc22d0"},
+    {"id": "create-aeronautics-variable-weight-block", "repo": "Raindancer118/skyworks-pack", "tag": "mods", "file": "CreateAeronauticsVariableWeightBlock-1.21.1-1.0.0.jar", "sha256": "f9fc9ba1cdc15510782140ef8ff674bfeabb5ef251d8173b179a99b6ebc64420"}
+  ],
+  "curseforge-only": [
+    {"id": "let-it-walk", "project": 1780503, "fileId": 9867986, "file": "let_it_walk-1.0.0.jar", "size": 1177338, "sha1": "dd12570531aa60466067c677ae0da29bb7200ca5", "sha512": "4ebb8a41be7a06e3ac348dd8218dae5d00a17a4cace2d6a14cef4479c8bcaf1eede59b94a3988676662db280cd8b8a99bfaae520be47447b811fbd185b7dc890"}
   ],
   "pins": {"sodium": "uMOpc5uV"},
   "exclude": ["iris-flw-compat", "iris"],
   "curseforge": {
     "projects": {"sophisticated-backpacks": 422301, "sophisticated-core": 618298, "create-liquid-fuel": 840734},
-    "omit": ["create-aeroworks", "sophisticated-backpacks-create-integration"]
+    "omit": ["create-aeroworks", "sophisticated-backpacks-create-integration", "cc-tweaked"]
   }
 }

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="122">
+<style>
+.card { box-sizing: border-box; height: 112px; padding: 0 20px; display: flex; align-items: center; gap: 20px; border-radius: 8px; background: #f0f2f5; color: #1f2328; font: 17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+img { width: 80px; height: 80px; flex: none; border-radius: 7px; }
+b { display: block; font-size: 21px; line-height: 1.35; }
+@media (max-width: 600px) {
+  .card { padding: 0 14px; gap: 14px; font-size: 14px; line-height: 1.35; }
+  img { width: 64px; height: 64px; }
+  b { font-size: 17px; line-height: 1.25; }
+}
+@media (prefers-color-scheme: dark) { .card { background: #1c2129; color: #f0f6fc; } }
+</style>
+<foreignObject width="100%" height="112"><div xmlns="http://www.w3.org/1999/xhtml" class="card"><img src="data:image/webp;base64,UklGRgoFAABXRUJQVlA4IP4EAACQIwCdASqgAKAAPjkYiUMiIaEcKjQAIAOEsoHYD2VdUyx+t5M30oz4niZ+tV0SX8A9YX/O9YB5Yf7AfES4A35frALkA4I7U+hgPLU+d85D/S/kB/gPNcCgsOTId+O1EmyPjKv1Fg/5pH/A1cqu/HFVtOLfklUywuPmNHqxD14IvyRQfuH0hv8Wuwm7EbNU3Vz02plzu9RtSPG7KgkpYvuWiJ2kbCnJPr8Nv8FRVvMfj3963qgnvJeguby9wdTvAFzUzBK5ddJXFTmQ/w+XWSnUp5beKBNIPtOUCexiy/M0TVECQdwGIYtx6YCrIh4bRDO2zA3Wez5Lefp849mRTX4dnLUnLEXQTxw8R2me4r0SIUM8JBxzoRB/qIsUNguMpgwQ0N1xIAD+/VMXW9QCe6ugLcBDa0e3RZ/f+LHIB2g+2eWkE1Bsvo9S0N8YENAiZyHoqGvy+Zo9VHc0WJX7Dzka61TW7xEsv5kIu4xTAzGAKz3IO34ss1lp9AtUm3MXSvqbPg/xBjtvYDOPqyet9+DogqjAJ30aSMFA0r4nh7lzRIp6vmrUxTRyZNv5+vFfH/HAe1XFE2n+XpyZ1cPWtxJzJ2fCb6QCjliyNKkalLT2dNqRl/3UVmPTi0uml/+glA6f+Q84Ip3dp2LzMqG9Oqb+gOSJ0zExF9pmzQiCh7MtMB5AHrY6SCOZbR5cEvaaIzRcAUSDWs/hUZmEby8jcVJfFUY4vZSr4AMOpl9Z4Gdo5XJPzi+x+y9AAB/G9EPu+1+D6IKy5VKboSltxWafuH/eetPKtb7XO4MZnV+IkPsk90faFt1STCJO+2gPomH9FFLYCOSzBO8fNjFZ6D//K7WKrwZJ5hFUBwVjv/nI/B8JVQzAJStmFXH3Za9S3oOoSAg0P6Bv9P92X7c0UiWivzpdQhr2gvKP9Y27S1Bm0gfrSFgLJ/Bt/HP/xlpkLY4PnWyjGKWX5BC5G3KbsZgtLTd1M0A65zWReE+8RqYJ0rOBcoEOSviB7n/Fk5TYIRYByJLm3jMMkakwiiMdUDBPFWW32htjZoO8dDrZ+n/1eh/+dWGikDEP6Cco0jnw4DBqgUaBE/8g546l5/SC8cUMI9T72sm2nkqA86NQifpBd/xd7Gp++d/kDJ90mzc7nq6P8ahMc+8ilC+MFrgXZYagicd4k5/51YvTyzs97qqRzP3+c/+97ew2C8IYoHYAwFJFUJdD+tWwC5UU8ruIZShw2mJ2Jtt0JjrC5MQTqi+ONiy68sE9XWwKRRf9+NNQVykq6hdURq53Q1UVJLD0eL00P//m/0XpBaEUumaRQmwzVaBYRx1oo0Yq2M5Jz3fU+2dgEDt8fWa5zX+8mDdbpjZoB50RFvN1gjuBGVRQZxW7n7GVc/+f+eMuL+z6x0Su66eF2WoCwMCeaW1IIvcD8r3Jn5PyBKhzOU4mXzvP+yublxtNX5QFpqix2KQtTaF3BU/dYHDnh4hHdrQUTm+CqFGplpBqVzqlyt+H/q6zmrn8+SAzZrpvwGe/Q9AMjm/MYCE/96v5vDhNRZZM8To1epz5OAFJR/cLKUs+92t0my3jlLVBs9yBFOxhFQu3R/6hf//SeekIouKEXB9YsQS0AEJd7ir4rwtk9Q2WUSNRQu9qmAMjmpNGqH/oZ9tWM0rg3JAdeJvzsAAvLzFHW+eCr2AfC9fSuPeoFChs8hfpxUAAAAA=" alt=""/><div><b>CC: Tweaked</b>ComputerCraft: programmierbare Computer und Roboter.</div></div></foreignObject>
+</svg>

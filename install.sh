@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rain's Skyworks: downloads every mod from its original source (Modrinth/GitHub), checks the hashes, copies the configs.
+# Rain's Skyworks: downloads every mod from its original source (Modrinth/GitHub/CurseForge), checks the hashes, copies the configs.
 # Usage: ./install.sh [target-dir] [version]     Needs: curl, jq, unzip, sha512sum
 set -euo pipefail
 target="${1:-./Rains-Skyworks}"; version="${2:-latest}"
@@ -12,7 +12,8 @@ echo "Rain's Skyworks $version -> $target"
 curl -fsSL -o "$work/pack.mrpack" "https://github.com/$repo/releases/download/$version/Rains-Skyworks-$version.mrpack"
 unzip -q "$work/pack.mrpack" -d "$work/pack"
 mkdir -p "$target"
-jq -r '.files[] | [.path, .downloads[0], .hashes.sha512] | @tsv' "$work/pack/modrinth.index.json" | while IFS=$'\t' read -r path url sha; do
+extra="$work/pack/curseforge-only.json"; [ -f "$extra" ] || echo '{"files":[]}' > "$extra"
+jq -r '.files[] | [.path, .downloads[0], .hashes.sha512] | @tsv' "$work/pack/modrinth.index.json" "$extra" | while IFS=$'\t' read -r path url sha; do
   dest="$target/$path"; mkdir -p "$(dirname "$dest")"
   if [ -f "$dest" ] && [ "$(sha512sum "$dest" | cut -d' ' -f1)" = "$sha" ]; then echo "ok    $path"; continue; fi
   curl -fsSL -o "$dest.part" "$url"

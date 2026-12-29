@@ -98,7 +98,7 @@ def collect(spec, items, lock):
     cfg = spec.get("curseforge", {})
     slugs = [i["slug"] for i in items]
     wanted, omitted = split_omitted(spec, slugs)
-    files, bundled, pending = [], [], []
+    files, bundled, pending = [(m["project"], m["fileId"]) for m in spec.get("curseforge-only", [])], [], []
     for it in items:
         if it["slug"] not in wanted:
             continue
@@ -163,6 +163,11 @@ def build_full(spec, items):
             raise SystemExit(f"{f['filename']}: sha1 differs from Modrinth")
         jars.append((f"mods/{f['filename']}", data))
     jars += [(f"mods/{m['file']}", build.fetch_github(m)[1]) for m in spec.get("github", [])]
+    for m in spec.get("curseforge-only", []):
+        data = download(build.curseforge_entry(m)["downloads"][0])
+        if hashlib.sha512(data).hexdigest() != m["sha512"]:
+            raise SystemExit(f"{m['file']}: sha512 differs from pack.json")
+        jars.append((f"mods/{m['file']}", data))
     out = ROOT / "dist" / f"{spec['name'].replace(' ', '-').replace(chr(39), '')}-{spec['version']}-full.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("manifest.json", json.dumps(manifest(spec, []), indent=1))

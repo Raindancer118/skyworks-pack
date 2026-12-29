@@ -5,6 +5,9 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import build
+
 JAVA = "/usr/lib/jvm/java-21-openjdk/bin/java"
 HEAP = os.environ.get("HEAP", "4G")
 
@@ -26,10 +29,14 @@ def scan(paths):
     print(f"virus scan: {len(new)} new files, {len(paths) - len(new)} already clean")
     if not new:
         return
-    r = subprocess.run(["clamscan", "-i", "--max-filesize=500M", "--max-scansize=1000M", *map(str, new.values())], capture_output=True, text=True)
-    print(r.stdout.strip())
-    if r.returncode:
-        raise SystemExit("virus scan failed: " + r.stderr)
+    by_size = sorted(new.values(), key=lambda p: p.stat().st_size)
+    parts = [part for i in range(3) if (part := by_size[i::3])]  # each clamscan needs about 1.3 GB for its database
+    with ThreadPoolExecutor(3) as pool:
+        runs = list(pool.map(lambda part: subprocess.run(["clamscan", "-i", "--max-filesize=500M", "--max-scansize=1000M", *map(str, part)], capture_output=True, text=True), parts))
+    for r in runs:
+        print("\n".join(l for l in r.stdout.splitlines() if "FOUND" in l or l.startswith(("Scanned files", "Infected files"))))
+    if any(r.returncode for r in runs):
+        raise SystemExit("virus scan failed: " + "".join(r.stderr for r in runs))
     cache.write_text(json.dumps(sorted(clean | set(new))))
 
 
@@ -162,7 +169,7 @@ def boot(work, nf):
 
 def main():
     mrpack = max((ROOT / "dist").glob("*.mrpack"), key=lambda p: p.stat().st_mtime)
-    index = json.loads(zipfile.ZipFile(mrpack).read("modrinth.index.json"))
+    index = build.read_mrpack(mrpack)
     nf = index["dependencies"]["neoforge"]
     work = Path(tempfile.mkdtemp(prefix="pack-test-", dir=os.environ.get("TMPDIR")))
     try:

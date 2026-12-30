@@ -112,6 +112,12 @@ def unordered_addons(jars, overrides):
     return sorted(found)
 
 
+def unknown_overrides(jars, overrides):
+    """Overrides for mods that are not there. FML shows a red warning screen at every start for those."""
+    present = {m for j in jars for m in read_mods(j)[0]}
+    return sorted(set(overrides) - present)
+
+
 def dependency_problems(jars, side, platform, overrides):
     mods, deps = dict(platform), []
     for j in jars:
@@ -146,11 +152,19 @@ def lost_overrides(work):
             if missing(tomllib.loads(p.read_text()), tomllib.loads((work / p.relative_to(root)).read_text()))]
 
 
+def use_voice_port(server, port):
+    """On its default port Simple Voice Chat stops the server as soon as a second test runs."""
+    config = server / "config" / "voicechat" / "voicechat-server.properties"
+    config.parent.mkdir(parents=True, exist_ok=True)
+    config.write_text(f"port={port}\n")
+
+
 def boot(work, nf):
     subprocess.run([JAVA, f"-Djava.io.tmpdir={work}", "-jar", "installer.jar", "--installServer", str(work)], cwd=work, check=True, capture_output=True, timeout=600)
     shutil.copytree(ROOT / "overrides", work, dirs_exist_ok=True)
     (work / "eula.txt").write_text("eula=true\n")
     (work / "server.properties").write_text("online-mode=false\nserver-ip=127.0.0.1\nlevel-seed=1\nview-distance=8\nsimulation-distance=6\nserver-port=25599\n")
+    use_voice_port(work, 25699)
     log, start, peak, ok = work / "out.log", time.time(), 0, False
     with log.open("w") as out:
         p = subprocess.Popen([JAVA, f"-Xmx{HEAP}", f"-Djava.io.tmpdir={work}", f"@libraries/net/neoforged/neoforge/{nf}/unix_args.txt", "nogui"],
@@ -200,10 +214,14 @@ def main():
         gaps = {side: dependency_problems([p for p, e in files if e[side.lower()] != "unsupported"], side, index["dependencies"], fml_overrides())
                 for side in ("CLIENT", "SERVER")}
         print("dependency problems:", gaps)
-        if unordered := unordered_addons([p for p, _ in files], fml_overrides()):
+        # only mods the client has too: fml.toml is shared, and FML warns about overrides for missing mods
+        shared = [p for p, e in files if e["client"] != "unsupported"]
+        if unknown := unknown_overrides(shared, fml_overrides()):
+            print("overrides/config/fml.toml names mods the client does not have:", unknown)
+        if unordered := unordered_addons(shared, fml_overrides()):
             print("no load order towards Create, add +create to dependencyOverrides in overrides/config/fml.toml:", unordered)
         shutil.rmtree(work / "client-mods")
-        ok = not any(gaps.values()) and not unordered and boot(work, nf)
+        ok = not any(gaps.values()) and not unordered and not unknown and boot(work, nf)
         print("PASS" if ok else "FAIL", f"| {len(files)} mods, {sum(e['server'] != 'unsupported' for _, e in files)} on the server")
         sys.exit(0 if ok else 1)
     finally:

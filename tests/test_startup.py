@@ -61,6 +61,10 @@ class LoadOrder(unittest.TestCase):
             self.assertEqual([], startup.unordered_addons([self.addon(f'ordering="{ordering}"')], {}))
         self.assertEqual([], startup.unordered_addons([self.addon("")], {"a": ["+create"]}))
 
+    def test_override_for_a_missing_mod_is_reported(self):
+        # FML greets the player with a red warning screen for those
+        self.assertEqual(["gone"], startup.unknown_overrides([self.addon("")], {"a": ["+create"], "gone": ["+create"]}))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -55,10 +55,7 @@ def main():
         shutil.copytree(ROOT / "overrides", server, dirs_exist_ok=True)
         (server / "eula.txt").write_text("eula=true\n")
         (server / "server.properties").write_text(f"online-mode=false\nserver-ip=127.0.0.1\nserver-port={PORT}\nlevel-seed=1\nview-distance=5\nsimulation-distance=4\n")
-        voice = server / "config" / "voicechat" / "voicechat-server.properties"  # its default port would clash with a parallel tests/startup.py
-        voice.parent.mkdir(parents=True, exist_ok=True)
-        voice.write_text("port=25698\n")
-        (client / "options.txt").write_text("onboardAccessibility:false\nskipMultiplayerWarning:true\nrenderDistance:4\nmaxFps:10\ntutorialStep:none\nsoundCategory_master:0.0\n")
+        startup.use_voice_port(server, 25698)
         horizons = client / "config" / "DistantHorizons.toml"  # its update dialog would block the join
         horizons.write_text("_version = 6\n[client.advanced.autoUpdater]\nenableAutoUpdater = false\n")
         server_log, client_log = ROOT / "dist" / "client-test-server.log", ROOT / "dist" / "client-test.log"

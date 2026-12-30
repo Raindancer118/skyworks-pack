@@ -105,5 +105,9 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/geckolib"><img src="cards/geckolib.svg" width="100%" alt="Geckolib: Bibliothek für die Animationen in Flight Control."></a>
 <a href="https://modrinth.com/mod/azimuth-api"><img src="cards/azimuth-api.svg" width="100%" alt="Azimuth API: Bibliothek für Bits &#x27;n&#x27; Bobs."></a>
 <a href="https://modrinth.com/mod/strut-your-stuff"><img src="cards/strut-your-stuff.svg" width="100%" alt="Strut Your Stuff: Bibliothek für Bits &#x27;n&#x27; Bobs."></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/create-rancher"><img src="cards/create-rancher.svg" width="100%" alt="Create Rancher: Mechanische Arme zum Treiben, Füttern, Scheren und Fischen."></a>
+<a href="https://modrinth.com/mod/createoverpressure"><img src="cards/createoverpressure.svg" width="100%" alt="Create: OverPressure: Rohrpost für Items: gebogene Röhren mit Filtern, Weichen und Pumpen."></a>
+<a href="https://modrinth.com/mod/petrols-parts"><img src="cards/petrols-parts.svg" width="100%" alt="Petrol&#x27;s Parts: Neue Getriebeteile wie Eckwellen und koaxiale Zahnräder, dazu eine eigene Rohrpost."></a>
+<a href="https://modrinth.com/mod/petrolpark"><img src="cards/petrolpark.svg" width="100%" alt="Petrolpark&#x27;s Library: Bibliothek für Petrol&#x27;s Parts."></a>
 
 Wie das Pack gebaut und getestet wird, steht in [BUILD.md](BUILD.md).

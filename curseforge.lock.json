@@ -71,6 +71,14 @@
   ],
   "slug": "aeroportals"
  },
+ "1d2792c0c687792a836c01308c090a27d30575e7": {
+  "file": "petrolsparts-1.21.1-1.3.8.jar",
+  "ids": [
+   1093607,
+   9725254
+  ],
+  "slug": "petrols-parts"
+ },
  "222c998ffc62cd734e1318134c7f182c68f2b527": {
   "file": "createframed-1.21.1-1.8.2.jar",
   "ids": [
@@ -567,6 +575,14 @@
   ],
   "slug": "hypertube"
  },
+ "c7374fcd9cc064d9288f6957d1a04ec90a8d3967": {
+  "file": "petrolpark-1.21.1-1.5.14.jar",
+  "ids": [
+   1093595,
+   9847280
+  ],
+  "slug": "petrolpark"
+ },
  "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d": {
   "file": "createbigcannons-5.11.7+mc.1.21.1.jar",
   "ids": [
@@ -606,6 +622,14 @@
    9978409
   ],
   "slug": "create-food"
+ },
+ "ceeceff3a93de84b25b0729fd5ab802fd3434d51": {
+  "file": "overpressure-0.1.7.4.jar",
+  "ids": [
+   1630290,
+   9196247
+  ],
+  "slug": "createoverpressure"
  },
  "cf46f7e8c1511f170abcdbee739944f0540549bf": {
   "file": "sable-neoforge-1.21.1-2.0.6.jar",
@@ -694,6 +718,14 @@
    8038954
   ],
   "slug": "create-ultimate-factory"
+ },
+ "ed143a59c34150ca27dd14a3651cdb53e766ddae": {
+  "file": "createrancher-1.21.1-1.0.7.jar",
+  "ids": [
+   1773456,
+   10534718
+  ],
+  "slug": "create-rancher"
  },
  "f991166f7c82b493481c876e3c83c9fac4159671": {
   "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",

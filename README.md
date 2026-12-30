@@ -42,6 +42,7 @@ Fabriken bauen und mit Luftschiffen drüberfliegen. Ein Create-Modpack für Mine
 <a href="https://modrinth.com/mod/distanthorizons"><img src="cards/distanthorizons.svg" width="100%" alt="Distant Horizons: Riesige Sichtweite: Berge und Küsten sind schon von Weitem zu sehen."></a>
 <a href="https://modrinth.com/mod/ssrd"><img src="cards/ssrd.svg" width="100%" alt="Separate Sable Render Distance: Macht auch Luftschiffe in der Ferne sichtbar, zusammen mit Distant Horizons."></a>
 <a href="https://github.com/Raindancer118/skyworks-pack/tree/main/norisk-fix"><img src="cards/norisk-fix.svg" width="100%" alt="NoRisk Fix: Verhindert, dass das Bild mit dem NoRisk Client und Distant Horizons flackert."></a>
+<a href="https://github.com/Raindancer118/skyworks-pack/tree/main/sprawl-fix"><img src="cards/sprawl-fix.svg" width="100%" alt="Sprawl Fix: Verhindert, dass das Spiel bei offenem Rezeptbuch mit Sprawl Crafting hängt."></a>
 <a href="https://modrinth.com/mod/simple-voice-chat"><img src="cards/simple-voice-chat.svg" width="100%" alt="Simple Voice Chat: Sprachchat im Spiel: Wer näher steht, ist lauter."></a>
 <a href="https://modrinth.com/mod/sodium"><img src="cards/sodium.svg" width="100%" alt="Sodium: Schnellere Grafik und deutlich mehr FPS."></a>
 <a href="https://modrinth.com/mod/immediatelyfast"><img src="cards/immediatelyfast.svg" width="100%" alt="ImmediatelyFast: Beschleunigt die Darstellung von Menüs, Texten und Objekten."></a>

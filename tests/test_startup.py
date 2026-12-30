@@ -41,5 +41,26 @@ class DependencyOverrides(unittest.TestCase):
             self.assertEqual([], startup.dependency_problems(jars, "SERVER", self.platform, {}))
 
 
+class LoadOrder(unittest.TestCase):
+    """Add-ons that load in parallel with Create sometimes break its registration, so each needs an order."""
+    @staticmethod
+    def addon(ordering, kind="required"):
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("META-INF/neoforge.mods.toml",
+                       f'[[mods]]\nmodId="a"\nversion="1"\n[[dependencies.a]]\nmodId="create"\ntype="{kind}"\nversionRange=""\n{ordering}\n')
+        buf.seek(0)
+        return buf
+
+    def test_unordered_addons_are_reported(self):
+        self.assertEqual(["a"], startup.unordered_addons([self.addon("")], {}))
+        self.assertEqual(["a"], startup.unordered_addons([self.addon('ordering="NONE"', "optional")], {}))
+
+    def test_declared_or_overridden_order_is_fine(self):
+        for ordering in ("AFTER", "BEFORE"):
+            self.assertEqual([], startup.unordered_addons([self.addon(f'ordering="{ordering}"')], {}))
+        self.assertEqual([], startup.unordered_addons([self.addon("")], {"a": ["+create"]}))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -97,6 +97,21 @@ def fml_overrides():
     return tomllib.loads(path.read_text()).get("dependencyOverrides", {}) if path.exists() else {}
 
 
+def unordered_addons(jars, overrides):
+    """Mods that may load in parallel with Create. That breaks Create now and then, so fml.toml has to order them."""
+    found = set()
+    for j in jars:
+        with zipfile.ZipFile(j) as z:
+            if "META-INF/neoforge.mods.toml" not in z.namelist():
+                continue
+            t = tomllib.loads(z.read("META-INF/neoforge.mods.toml").decode("utf-8-sig"))
+        for owner, entries in t.get("dependencies", {}).items():
+            if any(d["modId"] == "create" and d.get("type", "required").lower() in ("required", "optional")
+                   and d.get("ordering", "NONE").upper() == "NONE" for d in entries) and "+create" not in overrides.get(owner, []):
+                found.add(owner)
+    return sorted(found)
+
+
 def dependency_problems(jars, side, platform, overrides):
     mods, deps = dict(platform), []
     for j in jars:
@@ -185,8 +200,10 @@ def main():
         gaps = {side: dependency_problems([p for p, e in files if e[side.lower()] != "unsupported"], side, index["dependencies"], fml_overrides())
                 for side in ("CLIENT", "SERVER")}
         print("dependency problems:", gaps)
+        if unordered := unordered_addons([p for p, _ in files], fml_overrides()):
+            print("no load order towards Create, add +create to dependencyOverrides in overrides/config/fml.toml:", unordered)
         shutil.rmtree(work / "client-mods")
-        ok = not any(gaps.values()) and boot(work, nf)
+        ok = not any(gaps.values()) and not unordered and boot(work, nf)
         print("PASS" if ok else "FAIL", f"| {len(files)} mods, {sum(e['server'] != 'unsupported' for _, e in files)} on the server")
         sys.exit(0 if ok else 1)
     finally:

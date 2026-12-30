@@ -1,0 +1,20 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "sprawlfix"
+version = "0.1.0"
+displayName = "Sprawl Fix"
+authors = "Raindancer118"
+description = "Stops the game from freezing with the recipe book open when Sprawl Crafting runs in a big pack."
+
+[[mixins]]
+config = "sprawlfix.mixins.json"
+
+[[dependencies.sprawlfix]]
+modId = "sprawlcrafting"
+type = "optional"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "CLIENT"
